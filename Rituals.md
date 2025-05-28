@@ -2,11 +2,15 @@ Rituals can be realised by sacrificing fishes using a Sacrifial Knife to convey 
 
 
 
+
 ***
 
 
 
-Rite of Fortune requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essences.
+
+### Rite of Fortune
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essences.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rite of Fortune provides **Luck I** for **5 Minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rite of Fortune provides **Luck II** for **7 Minutes and 30 seconds**.
@@ -27,7 +31,9 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
-Rain Dance requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essence.
+### Rain Dance
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essence.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for **5 minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rain Dance sets the weather to **Rain** for **10 minutes**.
@@ -50,7 +56,9 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
-Charm of Butchery requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences.
+### Charm of Butchery
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives during approximately **10 minutes**, a **level 1** of Charm of Butchery to players in a radius of 32 blocks.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives during approximately **15 minutes**, a **level 2** of Charm of Butchery to players in a radius of 32 blocks.
@@ -73,7 +81,9 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
-Morph Steed requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence. 
+### Morph Steed
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence. 
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **15 minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **30 minutes**.
@@ -92,12 +102,15 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
+
 ***
 
 
 
 
-Conjure Beasts requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences and 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning Essence.
+### Conjure Beasts
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences and 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning Essence.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately **10 minutes**, with a **level of 1**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Conjure Beasts summons mobs during approximately **12 minutes and 30 seconds**, with a **level of 2**.
@@ -124,7 +137,9 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
-Divine Gift requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning Essence.
+### Divine Gift
+
+This ritual requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning Essence.
 
 Divine Gift creates **1 Bejeweled Magnet per <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations**, starting with 1 Bejeweled Magnet for 0 Aberrations.
 
