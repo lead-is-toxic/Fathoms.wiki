@@ -64,7 +64,7 @@ This ritual requires the <img src="https://github.com/user-attachments/assets/fd
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives a **level 2** Charm of Butchery effect to any players in a 32 block radius for **15 minutes**.
 * With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives a **level 3** Charm of Butchery effect to any players in a 32 block radius for **20 minutes**.
 
-For each level of the effect, chopping fishes have have 50% chances to drop an additional chunk of meat. This chance does **not** affect any other loot drops, such as ornate keys or Tell-Tale Hearts Tell-Tale Hearts.
+For each level of the effect, chopping fishes have have 50% chances to drop an additional chunk of meat. This chance does **not** affect any other loot drops, such as ornate keys or Tell-Tale Hearts.
 
 ![image](https://github.com/user-attachments/assets/b6bfdc43-78d2-4e06-afe7-b80805752530) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
