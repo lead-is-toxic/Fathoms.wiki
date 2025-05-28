@@ -127,7 +127,7 @@ The level of the effect of Conjure Beasts defines the amount of entities that ca
 
 The Sunken Scrawl of Conjure Beasts is Sunken Scrawl 1/2, found in Rocky Waters.
 
-According to the current understanding of the community of Tombglyph, this Scrawl might has "ERUPTION" written on it.
+According to the current understanding of the community of Tombglyph, this Scrawl has "ERUPTION" written on it.
 
 
 
