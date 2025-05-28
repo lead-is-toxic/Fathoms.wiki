@@ -33,7 +33,7 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 ### Rain Dance
 
-This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essence.
+This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essence.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for **5 minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rain Dance sets the weather to **Rain** for **10 minutes**.
