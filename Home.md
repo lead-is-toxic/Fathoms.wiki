@@ -1,1 +1,2 @@
-Welcome to the Fathoms wiki!
+## Spoiler Warning
+Fathoms is designed to be played blind, and by using this wiki you may lessen your experience with the pack. It is recommended to only use if you have already thoroughly experienced Fathoms, or are completely stuck and unable to figure out how to proceed.
