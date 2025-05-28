@@ -1,7 +1,10 @@
-Rituals can be preformed by sacrificing fish using a Sacrificial Knife to convey the proper traits to an Aberration Idol, the traits required for the different rituals are indicated on Sunken Scrawls. Rituals require the essences indicated, as well as at minimum one specimen of the indicated family, and no instances of other families, these can be ordinary fish of these families or Aberrated fish, with Aberrations making the rituals more powerful. Fish that have no families can be used in all rituals. To preform a ritual, players must give the Aberration Idols a Tell-Tale Heart.
+Rituals can be performed by sacrificing fish using a Chopping Block and a Sacrificial Knife to convey "essences" to an Aberration Idol. The essences required for each ritual are indicated on Sunken Scrawls, which can be obtained from Messages in a Bottle and Lockboxes. 
 
+Each ritual has an associated "family" of either Solstice or Eclipse, indicated by the symbol at the top of the ritual's associated Sunken Scrawl. The Rituals require at least one fish of the indicated family in addition to the essences indicated. The other family of fish cannot be included in the recipe or the ritual will fail. Fish with no family can be utilized in any ritual, but at least one fish of the associated family must be present among the sacrificed fish.
 
+Sacrificing aberrations has a unique effect on the rituals, making them more powerful the more aberrations used. The essence and family conditions must still be met when using aberrations, they simply make the ritual more potent. After sacrificing the proper fish for a ritual, you must "confirm" the ritual by giving the Aberration Idol a Tell-Tale Heart. After doing so, the effects of the ritual will occur.
 
+Rituals with an improper combination of essences will result in the player receiving the Bad Luck Effect.
 
 ***
 
