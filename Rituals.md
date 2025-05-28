@@ -1,5 +1,3 @@
-# This page describes Rituals
-
 Rituals can be realised by sacrificing fishes using a Sacrifial Knife to convey the proper traits to an Aberration Idol, the traits required for the different rituals are indicated on Sunken Scrawls. Rituals require the essences indicated, as well as at minimum one instance of the indicated family, and no instances of other families, fishes that have no families can be used in all rituals. Aberrations increase the power of rituals. To activate rituals, players must give the Aberration Idols a Tell-Tale Heart.
 
 
@@ -31,10 +29,10 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 Rain Dance requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Fortune essence.
 
-* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for 6000 ticks, so **5 minutes**.
-* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rain Dance sets the weather to **Rain** for 12000 ticks, so **10 minutes**.
-* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for 18000 ticks, so **15 minutes**.
-* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Thunder** for 12000 ticks, so **10 minutes**.
+* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for **5 minutes**.
+* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rain Dance sets the weather to **Rain** for **10 minutes**.
+* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Rain** for **15 minutes**.
+* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rain Dance sets the weather to **Thunder** for **10 minutes**.
 
 ![image](https://github.com/user-attachments/assets/f1db32dd-2569-4a9a-8c3c-22e6d700ddb4) ![image](https://github.com/user-attachments/assets/851962c3-910f-44b8-919e-0ae17137a9ad)
 
@@ -54,11 +52,11 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 Charm of Butchery requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences.
 
-* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives during approximately 600 seconds, so **10 minutes**, a **level 1** of Charm of Butchery to players in a radius of 32 blocks.
-* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives during approximately 900 seconds, so **15 minutes**, a **level 2** of Charm of Butchery to players in a radius of 32 blocks.
-* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives during approximately 1200 seconds, so **20 minutes**, a **level 3** of Charm of Butchery to players in a radius of 32 blocks.
+* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives during approximately **10 minutes**, a **level 1** of Charm of Butchery to players in a radius of 32 blocks.
+* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives during approximately **15 minutes**, a **level 2** of Charm of Butchery to players in a radius of 32 blocks.
+* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives during approximately **20 minutes**, a **level 3** of Charm of Butchery to players in a radius of 32 blocks.
 
-For each level of Charm of Butchery, chopping fishes have have 50% chances to drop an additional chop loot table. The different rolls are independant. Tell-Tale Hearts are not part of chop loot tables and not included in this.
+For each level of Charm of Butchery, chopping fishes have have 50% chances to drop an additional loot of chop of the fish. The different rolls are independant. Tell-Tale Hearts are not part of chop loot tables and not included in the potential additional drop.
 
 ![image](https://github.com/user-attachments/assets/b6bfdc43-78d2-4e06-afe7-b80805752530) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
@@ -77,10 +75,10 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 Morph Steed requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence. 
 
-* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a duration of 18000 ticks, so **15 minutes**.
-* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a duration of 36000 ticks, so **30 minutes**.
-* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a duration of 54000 ticks, so **45 minutes**.
-* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a duration of 72000 ticks, so **60 minutes**.
+* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **15 minutes**.
+* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **30 minutes**.
+* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **45 minutes**.
+* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Morph Steed transforms the nearest tamed horse to the Aberration Idol within a distance of 16 blocks into a **Kelpie**, for **60 minutes**.
 
 
 
@@ -101,11 +99,11 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 Conjure Beasts requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences and 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning Essence.
 
-* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately 600 seconds, so **10 minutes**, with a **level of 1**.
-* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Conjure Beasts summons mobs during approximately 750 seconds, so **12 minutes and 30 seconds**, with a **level of 2**.
-* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately 900 seconds, so **15 minutes**, with a **level of 3**.
-* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately 1050 seconds, so **17 minutes and 30 seconds**, with a **level of 4**.
-* With 4 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately 1200 seconds, so **20 minutes**, with a **level of 5**.
+* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately **10 minutes**, with a **level of 1**.
+* With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Conjure Beasts summons mobs during approximately **12 minutes and 30 seconds**, with a **level of 2**.
+* With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately **15 minutes**, with a **level of 3**.
+* With 3 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately **17 minutes and 30 seconds**, with a **level of 4**.
+* With 4 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Conjure Beasts summons mobs during approximately **20 minutes**, with a **level of 5**.
 
 Conjure Beasts can summon Drowneds which spawn when the selected position is water, and alternatively, Zombies with 30% chance, Creepers with 25% chance, Skeletons with 20% chance, Spiders with 20% chance, and Endermans with 5% chance. If Endermans are selected and that there is rain, they are not spawned.
 
