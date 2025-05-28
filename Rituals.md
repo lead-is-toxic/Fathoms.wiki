@@ -63,11 +63,11 @@ According to the current understanding of the community of Tombglyph, this Scraw
 
 This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences.
 
-* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives a *level 1** Charm of Butchery effect to any players in a 32 block radius for **10 Minutes**.
+* With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives a **level 1** Charm of Butchery effect to any players in a 32 block radius for **10 Minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives a **level 2** Charm of Butchery effect to any players in a 32 block radius for **15 minutes**.
 * With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives a **level 3** Charm of Butchery effect to any players in a 32 block radius for **20 minutes**.
 
-For each level of the effect, chopping fishes have have 50% chances to drop an additional chunk of meat. This chance does **not** affect any other loot drops, such as ornate keys or Tell-Tale Hearts.
+For each level of the effect, chopped fish have have a 50% chance to drop an additional chunk of meat. This chance does **not** affect any other loot drops, such as ornate keys or Tell-Tale Hearts.
 
 ![image](https://github.com/user-attachments/assets/b6bfdc43-78d2-4e06-afe7-b80805752530) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
