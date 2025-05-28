@@ -1,4 +1,4 @@
-Rituals can be preformed by sacrificing fish using a Sacrificial Knife to convey the proper traits to an Aberration Idol, the traits required for the different rituals are indicated on Sunken Scrawls. Rituals require the essences indicated, as well as at minimum one specimen of the indicated family, and no instances of other families, these can be normal fish of these families or Aberrated fish, with Aberrations making the rituals more powerful. Fish that have no families can be used in all rituals. To preform a ritual, players must give the Aberration Idols a Tell-Tale Heart.
+Rituals can be preformed by sacrificing fish using a Sacrificial Knife to convey the proper traits to an Aberration Idol, the traits required for the different rituals are indicated on Sunken Scrawls. Rituals require the essences indicated, as well as at minimum one specimen of the indicated family, and no instances of other families, these can be ordinary fish of these families or Aberrated fish, with Aberrations making the rituals more powerful. Fish that have no families can be used in all rituals. To preform a ritual, players must give the Aberration Idols a Tell-Tale Heart.
 
 
 
