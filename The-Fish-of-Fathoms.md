@@ -70,5 +70,3 @@ Carp and Man-Faced Carp can be obtained by fishing in the following biomes:
 </details>
 
 ***
-
-<img src="https://github.com/user-attachments/assets/418b9e9f-fc8b-4fda-bd7a-2915805cd435" align="absmiddle">
