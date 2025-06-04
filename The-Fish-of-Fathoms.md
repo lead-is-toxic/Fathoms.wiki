@@ -1,6 +1,9 @@
-
+Before the list of fish, there are some important notes:
+- Generic chopping loot such as Iron Nuggets and Ornate Keys has been excluded.
+- Tell-Tale Hearts have been excluded from chopping loot because one will drop for every aberration.
+- This list uses the symbols found in the pack where possible instead of names, if you are unfamilar with any symbols, please look at the legend below.
 <details>
-<summary>Symbol Key</summary>
+<summary>Symbol Legend</summary>
 <br>
 
 |Symbol|Meaning|
@@ -16,7 +19,7 @@
 
 ***
 
-# Carp & M̴̡̙͓̬̩͕̳̤͎͍̃͗̈̽͑̄̔̉̎̊̋͋̀͑̕ả̸̧̢̬̣̤̯̼͖̫̠̣̖̤̼̻͓̱̘͕̙͕͛ṋ̵̟̹̖̲͔́͆̅̌̓͐̒̉̀̆̌͐̽͒͑̀̿̌̕͝͠-̵̧̧̣̼̣̱̭͔̜͚̖̦̝̮̩̪̰͎̘͎̃̉̍͂̌̌͂͐́͒̽͛͐̋́̚̕ͅF̵̰͈̭̫͍͊̾̍̓͆̐̑̉̍̓a̸̗̾̅̉̐͗̈̏̐͒̽̀̉̉̑̓̍̃ͅc̸̨̯͕̗̠͖̲̗̘̜̗̞͓͆̍̅̏̂̄̒͋̈́̃̕͘͝͝͠͝ȩ̵̪̼͔̯͊͊d̷̨͉͉̙̙͈͈̙̘͍͚̹͕͓̏̎͆͜͝ ̵̢̢͎̳͔̩͖̻̳̐͛̽̔̽͜Ċ̷̨̧̩͇̗͚̯̟͇͈͉̱̮̖͇̻͇́̿̓́̅͌ǎ̵̞̙͓͚͙̙̰͉͓͕̜͆ȓ̴͍͍̳͉̩̩̘̙͙̜̖̼̳̰͗͐͋̀̓͗̍̕̕p̶̨̡̝͎̮̺͍̬̼̰̩̝͉͊̂̿̅͛͂̊̇͊̊̏͊̿͝
+# Carp & Man-Faced Carp
 
 ![Carp](https://github.com/user-attachments/assets/a135e24b-b50f-4883-a782-d56d503f18a1) ![Man-Faced Carp](https://github.com/user-attachments/assets/361db3ff-2949-4883-9984-45460780ff5c)
 |Family|Essence|
@@ -61,8 +64,7 @@
 
 |Carp||Man-Faced Carp||
 |:---:|:---:|:---:|:---:|
-|Fish Filet|1-2|Fish Filet|1-2|
-|N/A||Tell-Tale Heart|1|
+|Fish Filet|x1|Rotten Flesh|x1|
 </details>
 
 ***
