@@ -1,7 +1,8 @@
 Before the list of fish, there are some important notes:
-- Generic chopping loot such as Iron Nuggets and Ornate Keys has been excluded.
+- Generic chopping loot (such as Iron Nuggets and Ornate Keys) has been excluded.
 - Tell-Tale Hearts have been excluded from chopping loot because one will drop for every aberration.
 - This list uses the symbols found in the pack where possible instead of names, if you are unfamilar with any symbols, please look at the legend below.
+- This document does not go into detail on Solstice and Eclipse family mechanics.
 <details>
 <summary>Symbol Legend</summary>
 <br>
@@ -27,9 +28,10 @@ Before the list of fish, there are some important notes:
 | <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> | <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> |
 
 <details>
-<summary>Biomes</summary>
+<summary>Location</summary>
 <br>
 
+Carp and Man-Faced Carp can be obtained by fishing in the following biomes:
 * Birch Forest
 * Cherry Grove
 * Dark Forest
