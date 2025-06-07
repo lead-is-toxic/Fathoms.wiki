@@ -632,7 +632,7 @@ Ghost Shrimp are baits that have 50% Bait Consumption Chance, give +0.5 Aberrati
 Ghost Shrimp are edible, they give the effect Wither V for 5 seconds and can be eaten in 0.8 seconds, so half the time that food commonly takes to be consummed. Eating Ghost Shrimp do not provide Tell-Tale Hearts.
 
 *****
-#### Swordfish <img src="assets/swordfish_texture.png" align="absmiddle">
+### Swordfish <img src="assets/swordfish_texture.png" align="absmiddle">
 The Swordfish is a global fish that originates from the datapack *[The Creeper's Code](https://thecreeperscode.com)* and have compatibility features in Fathoms.
 
 <details>
