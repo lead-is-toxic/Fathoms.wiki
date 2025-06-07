@@ -64,7 +64,7 @@ In the biomes Jungle, Sparse Jungle, and Bamboo Jungle:
 
 - <img src="assets/bamboo.png" align="absmiddle"> Bamboo, with 2 Weight.
 
-</details><br>
+</details>
 
 
 ***
