@@ -117,7 +117,7 @@ Vanilla fish and their Aberrations have no Families and no Essences, and cannot 
 
 
 ### Carp <img src="assets/carp_texture.png" align="absmiddle"> <img src="assets/carp_model.png" align="absmiddle">
-The Carp is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
+The Carp is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
 
 <details>
 <summary>Carp are generally catchable in biomes that have few or no other fishes, and have a Weight of 40.</summary>
@@ -163,7 +163,7 @@ When chopped, Man-Faced Carp drop 1 <img src="assets/tell_tale_heart.png" align=
 ***
 
 ### Bass <img src="assets/bass_texture.png" align="absmiddle"> <img src="assets/bass_model.png" align="absmiddle">
-The Bass is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/mass.png" align="absmiddle"> Mass essence.
+The Bass is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/mass.png" align="absmiddle"> Mass essence.
 
 <details>
 <summary>Bass are generally catchable in biomes that have few or no other fishes, and have a Weight of 40.</summary>
@@ -210,7 +210,7 @@ When chopped, Bottomless Bass drop 1 <img src="assets/tell_tale_heart.png" align
 *****
 
 ### Catfish <img src="assets/catfish_texture.png" align="absmiddle"> <img src="assets/catfish_model.png" align="absmiddle">
-The Catfish is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
+The Catfish is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
 
 Catfish are catchable in the biomes River, Frozen River, Swamp, and Mangrove Swamp. Catfish have a Weight of 20.
 
@@ -226,7 +226,7 @@ When chopped, Obsidian Catfish drop 1 <img src="assets/tell_tale_heart.png" alig
 ***
 
 ### Trout <img src="assets/trout_texture.png" align="absmiddle"> <img src="assets/trout_model.png" align="absmiddle">
-The Trout is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
+The Trout is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
 
 Trout are catchable in the biomes River, Frozen River, Swamp, and Mangrove Swamp. Trout have a Weight of 20.
 
@@ -242,7 +242,7 @@ When Chopped, Mouthful Trout drop 1 <img src="assets/tell_tale_heart.png" align=
 *****
 
 ### Bream <img src="assets/bream_texture.png" align="absmiddle"> <img src="assets/bream_model.png" align="absmiddle">
-The Bream is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
+The Bream is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
 
 Bream are catchable in the biomes River and Frozen River during night, and have a Weight of 30.
 
@@ -258,7 +258,7 @@ When chopped, Gleaming Bream drop 1 <img src="assets/tell_tale_heart.png" align=
 ***
 
 ### Walleye <img src="assets/walleye_texture.png" align="absmiddle"> <img src="assets/walleye_model.png" align="absmiddle">
-The Walleye is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/cunning.png" align="absmiddle"> Cunning essence.
+The Walleye is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/cunning.png" align="absmiddle"> Cunning essence.
 
 Walleyes are catchable in the biomes River and Frozen River during night, and have a Weight of 30.
 
@@ -276,7 +276,7 @@ Lobotom-Eyes are inspired by [lobotomy](https://en.wikipedia.org/wiki/Lobotomy).
 *****
 
 ### Perch <img src="assets/perch_texture.png" align="absmiddle"> <img src="assets/perch_model.png" align="absmiddle">
-The Perch is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/mass.png" align="absmiddle"> Mass essence.
+The Perch is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/mass.png" align="absmiddle"> Mass essence.
 
 <details>
 <summary>Perch are generally catchable in cold biomes that are not oceans, and have a Weight of 20.</summary>
@@ -313,7 +313,7 @@ When chopped, Feathered Perch drop 1 <img src="assets/tell_tale_heart.png" align
 ***
 
 ### Pike <img src="assets/pike_texture.png" align="absmiddle"> <img src="assets/pike_model.png" align="absmiddle">
-The Pike is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/cunning.png" align="absmiddle"> Cunning essence.
+The Pike is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/cunning.png" align="absmiddle"> Cunning essence.
 
 
 <details>
@@ -352,7 +352,7 @@ When chopped, Gnashing Pike drop 1 <img src="assets/tell_tale_heart.png" align="
 *****
 
 ### Tuna <img src="assets/tuna_texture.png" align="absmiddle"> <img src="assets/tuna_model.png" align="absmiddle">
-The Tuna is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/mass.png" align="absmiddle"> Mass essence.
+The Tuna is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/mass.png" align="absmiddle"> Mass essence.
 
 <details>
 <summary>Tuna are generally catchable in oceans, and have a Weight of 30.</summary>
@@ -386,7 +386,7 @@ When chopped, Sporing Tuna drop 1 <img src="assets/tell_tale_heart.png" align="a
 ***
 
 ### Red Snapper <img src="assets/red_snapper_texture.png" align="absmiddle"> <img src="assets/red_snapper_model.png" align="absmiddle">
-The Red Snapper is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
+The Red Snapper is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
 
 <details>
 <summary>Red Snappers are generally catchable in oceans, and have a Weight of 30.</summary>
@@ -420,7 +420,7 @@ When chopped, Eyeballer Joneses drop 1 <img src="assets/tell_tale_heart.png" ali
 *****
 
 ### Anglerfish <img src="assets/anglerfish_texture.png" align="absmiddle"> <img src="assets/anglerfish_model.png" align="absmiddle">
-The Anglerfish is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that have the <img src="assets/cunning.png" align="absmiddle"> Cunning essence, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
+The Anglerfish is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/cunning.png" align="absmiddle"> Cunning essence, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
 Anglerfish are catchable in the biome Rocky Waters, and have a Weight of 10. During daytime, Anglerfish are 4 times rarer than their base chances to be caught.
 
@@ -438,7 +438,7 @@ When chopped, Tanglerfish drop 1 <img src="assets/tell_tale_heart.png" align="ab
 ***
 
 ### Eel <img src="assets/eel_texture.png" align="absmiddle"> <img src="assets/eel_model.png" align="absmiddle">
-The Eel is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that have the <img src="assets/stamina.png" align="absmiddle"> Stamina essence, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
+The Eel is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/stamina.png" align="absmiddle"> Stamina essence, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
 Eels are catchable in the biome Rocky Waters, and have a Weight of 10. During daytime, Eels are 4 times rarer than their base chances to be caught.
 
@@ -567,6 +567,8 @@ The Tropical Fish is a global [vanilla](https://minecraft.wiki/w/Tropical_Fish_(
 Tropical Fish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Mangrove Swamp, and Lush Caves. Tropical Fish have a Weight of 2.
 
 Tropical Fish have no essences and are non choppable.
+
+Tropical Fish can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Jesterfish <img src="assets/jesterfish_texture.png" align="absmiddle">
 The Jesterfish is the Aberration of the Tropical Fish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
