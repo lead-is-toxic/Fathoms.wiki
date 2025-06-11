@@ -105,7 +105,7 @@ The generic chop loot separately have 5% chance to drop 1 <img src="assets/ornat
 </details><br>
 
 Fish with the <img src="assets/mass.png" align="absmiddle"> Mass essence have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe.<br>
-Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double chances to drop items in the generic chop loot, and so have 10% chance to drop content of the first pool and 10% chnce to drop a <img src="assets/ornate_key.png" align="absmiddle"> Ornate Key.
+Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double chances to drop items in the generic chop loot, and so have 10% chance to drop content of the first pool and 10% chance to drop a <img src="assets/ornate_key.png" align="absmiddle"> Ornate Key.
 
 ***
 
