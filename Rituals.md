@@ -1,6 +1,6 @@
-Rituals can be performed by sacrificing fish using a Chopping Block and a Sacrifial Knife to convey traits to an Aberration Idol, the traits required for each ritual are indicated on Sunken Scrawls, Sunken Scrawls are obtainable by opening Messages in Bottles and Lockboxes.
+Rituals can be performed by sacrificing fish using a Chopping Block and a Sacrifial Knife to convey traits to an Aberration Idol, the traits required for each ritual are indicated on Sunken Scrawls, Sunken Scrawls are obtainable by opening Messages in Bottles.
 
-To be performed, rituals require at minimum one occurrence of the family that they are associated to, that is indicated by the symbol at the top of the page of recipe of their Sunken Scrawl, and require to have no occurrences of other families. Fish that have no families can be used in all rituals as they convey no families.
+Rituals can be associated to a family, that is indicated by the symbol at the top of the page of recipe of their Sunken Scrawl. To be performed, rituals that are associated to a family require at minimum one occurrence of the family that they are associated to, and require to have no occurrences of other families. Fish that have no families can be used in all rituals as they convey no families.
 
 Rituals require specific essences to be performed, the required essences are indicated by the symbols at the bottom of the page of recipe of the Sunken Scrawl of each ritual.
 
@@ -8,7 +8,7 @@ Aberrations increase the power of rituals.
 
 After conveying essences, players must give the Aberration Idols a Tell-Tale Heart to confirm and activate the rituals.
 
-Combinations of traits that do not correspond to any ritual are invalid rituals, they provide Bad Luck I for 30 seconds to the player who activates them.
+Combinations of traits that do not correspond to any ritual are invalid rituals, they provide Bad Luck I for 30 seconds to the player who activates them and return a Tell-Tale Heart.
 
 
 
@@ -20,13 +20,13 @@ Combinations of traits that do not correspond to any ritual are invalid rituals,
 
 ### Rite of Fortune
 
-This ritual requires the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family, and 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences.
+This ritual requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences, and no specific family.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rite of Fortune provides **Luck I** for **5 Minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Rite of Fortune provides **Luck II** for **7 Minutes and 30 seconds**.
 * With 2 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Rite of Fortune provides **Luck III** for **10 Minutes**.
 
-![image](https://github.com/user-attachments/assets/fc66ee79-1a3d-4cb2-9cbe-833ef5adf5e5) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
+![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
 
 
 The Sunken Scrawl of Rite of Fortune is the Sunken Scrawl 1/4 of Ocean.
@@ -68,7 +68,7 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 ### Charm of Butchery
 
-This ritual requires the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family, and 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences.
+This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences, and no specific family.
 
 * With 0 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberrations, Charm of Butchery gives a **level 1** of Charm of Butchery to players in a radius of 32 blocks during approximately **10 minutes**.
 * With 1 <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Aberration, Charm of Butchery gives a **level 2** of Charm of Butchery to players in a radius of 32 blocks during approximately **15 minutes**.
@@ -76,7 +76,7 @@ This ritual requires the <img src="https://github.com/user-attachments/assets/fd
 
 For each level of Charm of Butchery, chopping fish have have 50% chances to drop an additional loot of chop of the fish. The different rolls are independant. Tell-Tale Hearts are not part of chop loot tables and not included in the potential additional drop.
 
-![image](https://github.com/user-attachments/assets/b6bfdc43-78d2-4e06-afe7-b80805752530) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
+![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
 
 The Sunken Scrawl of Charm of Butchery is the Sunken Scrawl 3/4 of Ocean.
@@ -164,4 +164,4 @@ According to the current understanding of the community of Tombglyph, a custom a
 
 
 
-*Updated for Fathoms 1.0 - "Dredge the Depths".*
+*Updated for Fathoms 1.1 - "World Tour".*
