@@ -913,7 +913,7 @@ Pupfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
 *****
 
 ### Tripodfish <img src="assets/tripodfish_texture.png" align="absmiddle"> <img src="assets/tripodfish_model.png" align="absmiddle">
-The Tripodfish is a global fish that has the <img src="assets/Abyssal.png" align="absmiddle"> Abyssal essence, its rarity is <span style="color: #55FFFF;">Rare</span>.
+The Tripodfish is a global fish that has the <img src="assets/abyssal.png" align="absmiddle"> Abyssal essence, its rarity is <span style="color: #55FFFF;">Rare</span>.
 
 Tripodfish are catchable in the biome Deep Dark, and have a Weight of 30.
 
