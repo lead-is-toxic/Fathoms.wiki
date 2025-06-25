@@ -9,7 +9,7 @@ When loot is caught via fishing, Fathoms first define the type of loot, that can
 To define what loot is caught, Fathoms use Weight, the more Weight an entry has, the more chance it have to be selected if it's conditions to be available are fullfilled.<br>
 To define what loot is caught, Fathoms use Quality, that is affected by [Luck](https://minecraft.wiki/w/Luck).
 
-By default, ordinary fish have 50 Weight and -1 Quality, Aberrations have 2 Weight and 1 Quality during daytime and 4 Weight and 2 Quality during nighttime, Junk have 30 Weight and -2 Quality, and Treasures have 5 Weight and 2 Quality. This can be affected by Baits.
+By default, ordinary fish have 50 Weight and -1 Quality, Aberrations have 2 Weight and 1 Quality during daytime and 4 Weight and 2 Quality during nighttime, Junk have 15 Weight and -2 Quality and are uncatchable in Ancient Reservoirs, and Treasures have 2 Weight and 2 Quality. This can be affected by Baits.
 
 When an ordinary fish is selected, the caught fish depends on the conditions to catch the fish, like the biomes that the fish is in, and on it's specific Weight and Quality property.<br>
 Aberrations do not use Weight, and so when an Aberration is selected, all of the Aberrations generally have the same chance to be caught.
