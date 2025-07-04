@@ -444,7 +444,7 @@ When chopped, Eyeballer Joneses drop 1 <img src="assets/tell_tale_heart.png" ali
 *****
 
 ### Halibut <img src="assets/halibut_texture.png" align="absmiddle"> <img src="assets/halibut_model.png" align="absmiddle">
-The Tuna is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/stamina.png" align="absmiddle"> Mass essence.
+The Tuna is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
 
 <details>
 <summary>Halibut are generally catchable in oceans, and have a Weight of 20.</summary>
