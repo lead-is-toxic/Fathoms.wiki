@@ -844,7 +844,7 @@ The Lobster is a global fish that has the <img src="assets/mass.png" align="absm
 
 Lobsters are catchable in the biomes Oasis and Ancient Resrvoir, and have a Weight of 15.
 
-Lobsters have a tough shell that prevents them to be chopped by certain tools, their shell can only be pierced using a Ornate Cleaver or a Sacrificial Knife.
+Lobsters have a tough shell that prevents them to be chopped by certain tools, their shell can only be pierced using a Ornate Cleaver or a Sacrificial Knife and they are unaffected by the chance to double loot of Ornate Cleavers.
 
 When chopped, Lobsters drop 1 generic chop loot, 1 <img src="assets/lobster_tail.png" align="absmiddle"> Lobster Tail, have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe, and drop 10 experience points.
 
@@ -865,7 +865,7 @@ Blue Lobster items are named "Lobster?!", this is a reference to the datapack [V
 #### <img src="assets/aberration.png" align="absmiddle"> Unsightly Mass <img src="assets/unsightly_mass_texture.png" align="absmiddle"> <img src="assets/unsightly_mass_model.png" align="absmiddle">
 The Unsightly Mass is the Aberration of the Lobster, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Unsightly Masses have a tough shell that prevents them to be chopped by certain tools, their shell can only be pierced using a Ornate Cleaver or a Sacrificial Knife.
+Unsightly Masses have a tough shell that prevents them to be chopped by certain tools, their shell can only be pierced using a Ornate Cleaver or a Sacrificial Knife and they are unaffected by the chance to double loot of Ornate Cleavers.
 
 When chopped, Unsightly Masses drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chop loot, 1 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 20 experience points.
 
