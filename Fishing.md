@@ -447,7 +447,7 @@ When chopped, Eyeballer Joneses drop 1 <img src="assets/tell_tale_heart.png" ali
 The Halibut is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/stamina.png" align="absmiddle"> Stamina essence.
 
 <details>
-<summary>Halibut are generally catchable in oceans, and have a Weight of 20.</summary>
+<summary>Halibut are generally catchable in cold oceans, and have a Weight of 20.</summary>
 Halibut are catchable in the following biomes:
 
 - Cold Ocean
@@ -474,7 +474,7 @@ When chopped, Crystal Halibut drop 1 <img src="assets/tell_tale_heart.png" align
 The Tilapia is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/mass.png" align="absmiddle"> Mass essence.
 
 <details>
-<summary>Tilapia are generally catchable in oceans, and have a Weight of 20.</summary>
+<summary>Tilapia are generally catchable in cold oceans, and have a Weight of 20.</summary>
 Tilapia are catchable in the following biomes:
 
 - Cold Ocean
