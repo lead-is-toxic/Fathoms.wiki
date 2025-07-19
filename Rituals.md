@@ -2,7 +2,7 @@
 
 ## Ritual Basics
 
-Rituals can be performed by sacrificing fish using a <img src="assets/mangrove_chopping_block.png" align="absmiddle">Chopping Block and a Sacrifial Knife to convey traits to an Aberration Idol. The traits required for each ritual are indicated on Sunken Scrawls, which are found by opening Messages in Bottles in specified biomes.
+Rituals can be performed by sacrificing fish using a <img src="assets/mangrove_chopping_block.png" align="absmiddle">Chopping Block and a Sacrifial Knife to convey traits to an Aberration Idol. Instructions for each ritual are found on **Sunken Scrawls**, items that are obtained by opening Messages in Bottles in specified biomes.
 
 Rituals may or may not be associated with a family, indicated by the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle">Solstice or <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle">Eclipse symbols at the top of the their associated Sunken Scrawls. To be performed, rituals that are associated with a family require at minimum, one occurrence of that family. Additionally, there must be no occurrences of the other family. Fish that have no families can be used in all rituals.
 
@@ -10,7 +10,7 @@ Rituals require a specific combination or "recipe" of essences in order to be pe
 
 Using Aberrations in rituals will increase the power of their effects. The effect varies by ritual.
 
-The language that appears on the Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl is provided but these translations are not guaranteed to be correct.
+The language that appears on the Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
 
 ***
 
