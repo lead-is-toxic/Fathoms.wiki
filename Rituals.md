@@ -10,7 +10,7 @@ Rituals require a specific combination or "recipe" of essences in order to be pe
 
 Using Aberrations in rituals will increase the power of their effects. The effect varies by ritual.
 
-The language that appears on the Sunken Scrawls is called Tombglyph. It replaces letters in the english alphabet with custom symbols. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
+The language that appears on Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
 
 ***
 
@@ -18,6 +18,7 @@ The language that appears on the Sunken Scrawls is called Tombglyph. It replaces
 
 This ritual requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences and no specific family.
 
+Rite of Fortune gives the player who completed the Ritual the **Luck** effect for a variable duration and with varying magnitude.
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
 | :--------: | :--------: |
 | None | **Luck I** for 5 Minutes |
@@ -30,7 +31,7 @@ This ritual requires 2 <img src="https://github.com/user-attachments/assets/f305
 | :--------: | :--------: |
 | Ocean | 1/4 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"GARGANTUA"**
+The Tombglyph on this Sunken Scrawl appears to read **"GARGANTUA"**
 
 ***
 
@@ -38,6 +39,7 @@ The Tombglyph on this Sunken Scrawl appears to say: **"GARGANTUA"**
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family. It requires 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence.
 
+Rain Dance changes the weather to either **Rain** or **Thunder** for a variable amount of time.
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
 | :--------: | :--------: |
 | None | **Rain** for 5 Minutes |
@@ -51,7 +53,7 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 | :--------: | :--------: |
 | Ocean | 2/4 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"HARBINGER"**
+The Tombglyph on this Sunken Scrawl appears to read **"HARBINGER"**
 
 ***
 
@@ -73,7 +75,7 @@ For each level of Charm of Butchery, chopping fish within 32 blocks of the aberr
 | :--------: | :--------: |
 | Ocean | 3/4 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"WRINKLE"**
+The Tombglyph on this Sunken Scrawl appears to read **"WRINKLE"**
 
 ***
 
@@ -96,7 +98,7 @@ Morph Steed transforms the tamed horse nearest to the Aberration Idol within a d
 | :--------: | :--------: |
 | Ocean | 4/4 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"COWARDICE"**
+The Tombglyph on this Sunken Scrawl appears to read **"COWARDICE"**
 
 ***
 
@@ -124,7 +126,7 @@ The level of Conjure Beasts will determine the amount of mobs that are spawned. 
 | :--------: | :--------: |
 | Rocky Waters | 1/2 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"ERUPTION"**
+The Tombglyph on this Sunken Scrawl appears to read **"ERUPTION"**
 
 ***
 
@@ -132,7 +134,7 @@ The Tombglyph on this Sunken Scrawl appears to say: **"ERUPTION"**
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family. It requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences, 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
-Divine Gift creates a variable amount of **Bejeweled Magnets** upon completion of the ritual. They can be used as fishing bait in order to allow catching of various minerals (Iron Ingots, Diamonds, etc).
+Divine Gift creates a variable number of **Bejeweled Magnets** upon completion of the ritual. They can be used as fishing bait in order to allow catching of various minerals (Iron Ingots, Diamonds, etc).
 
 | Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
 | :--------: | :--------: |
@@ -148,7 +150,7 @@ Divine Gift creates a variable amount of **Bejeweled Magnets** upon completion o
 | :--------: | :--------: |
 | Rocky Waters | 2/2 |
 
-The Tombglyph on this Sunken Scrawl appears to say: **"CONSERVATORY"**
+The Tombglyph on this Sunken Scrawl appears to read **"CONSERVATORY"**
 
 ***
 ### Version History
