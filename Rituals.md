@@ -31,7 +31,7 @@ Rite of Fortune gives the player who completed the Ritual the **Luck** effect fo
 | :--------: | :--------: |
 | Ocean | 1/4 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"GARGANTUA"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"GARGANTUA"**
 
 ***
 
@@ -53,7 +53,7 @@ Rain Dance changes the weather to either **Rain** or **Thunder** for a variable 
 | :--------: | :--------: |
 | Ocean | 2/4 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"HARBINGER"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"HARBINGER"**
 
 ***
 
@@ -75,7 +75,7 @@ For each level of Charm of Butchery, chopping fish within 32 blocks of the aberr
 | :--------: | :--------: |
 | Ocean | 3/4 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"WRINKLE"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"WRINKLE"**
 
 ***
 
@@ -98,7 +98,7 @@ Morph Steed transforms the tamed horse nearest to the Aberration Idol within a d
 | :--------: | :--------: |
 | Ocean | 4/4 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"COWARDICE"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"COWARDICE"**
 
 ***
 
@@ -126,7 +126,7 @@ The level of Conjure Beasts will determine the amount of mobs that are spawned. 
 | :--------: | :--------: |
 | Rocky Waters | 1/2 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"ERUPTION"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"ERUPTION"**
 
 ***
 
@@ -150,7 +150,7 @@ Divine Gift creates a variable number of **Bejeweled Magnets** upon completion o
 | :--------: | :--------: |
 | Rocky Waters | 2/2 |
 
-The Tombglyph on this Sunken Scrawl appears to read **"CONSERVATORY"**
+The Tombglyph on this ritual's Sunken Scrawl appears to read **"CONSERVATORY"**
 
 ***
 ### Version History
