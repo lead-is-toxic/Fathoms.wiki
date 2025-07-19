@@ -68,17 +68,12 @@ Jungle Biomes:
 
 Fish can have a **Family** that is either <img src="assets/solstice.png" align="absmiddle"> Solstice or <img src="assets/eclipse.png" align="absmiddle"> Eclipse. All fish that have a Family have a counterpart species that is caught under same conditions and has the other Family. Which Family of fish you catch is determined by the current moon phase.
 
-<img src="assets/solstice.png" align="absmiddle"> Solstice Family
-* <img src="assets/full_moon.png" align="absmiddle"> Full Moon
-* <img src="assets/waxing_gibbous.png" align="absmiddle"> Waxing Gibbous
-* <img src="assets/first_quarter.png" align="absmiddle"> First Quarter
-* <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent
-
-<img src="assets/eclipse.png" align="absmiddle"> Eclipse Family
-* <img src="assets/new_moon.png" align="absmiddle"> New Moon
-* <img src="assets/waning_crescent.png" align="absmiddle"> Waning Crescent
-* <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter
-* <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous
+| <img src="assets/solstice.png" align="absmiddle"> Solstice Family | <img src="assets/eclipse.png" align="absmiddle"> Eclipse Family |
+| -------- | -------- |
+| <img src="assets/full_moon.png" align="absmiddle"> Full Moon | <img src="assets/new_moon.png" align="absmiddle"> New Moon |
+| <img src="assets/waxing_gibbous.png" align="absmiddle"> Waxing Gibbous | <img src="assets/waning_crescent.png" align="absmiddle"> Waning Crescent |
+| <img src="assets/first_quarter.png" align="absmiddle"> First Quarter | <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter |
+| <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent | <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous |
 
 ***
 
@@ -206,7 +201,7 @@ The Pufferfish is a global [vanilla](https://minecraft.wiki/w/Pufferfish_(item))
 
 Pufferfish are catchable in Lukewarm Oceans, Deep Lukewarm Oceans, and Warm Oceans. Tropical Fish with a weight of 10.
 
-Pufferfish have no essences and are non choppable.
+Pufferfish have no essences and are non-choppable.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Shimmerspine Pufferfish <img src="assets/shimmerspine_pufferfish_texture.png" align="absmiddle">
 The Shimmerspine Pufferfish is the Aberration of the Pufferfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
