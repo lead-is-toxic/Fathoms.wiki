@@ -1,34 +1,39 @@
-<!--Images of models have been made by opening the model in Blockbench, selecting the "Isometric Left (2:1)" angle, and unzooming the camera until what is displayed fit the required size, which is the biggest possible image of 64 or less pixels in height for the images of models in the secitons of fish, and 32 or less pixels of height in the image of Mangrove Chopping Block.
+<!--Images of models have been made by opening the model in Blockbench, selecting the "Isometric Left (2:1)" angle, and unzooming the camera until what is displayed fits the required size, which is the biggest possible image of 64 or less pixels in height for the images of models in the secitons of fish, and 32 or less pixels of height in the image of Mangrove Chopping Block.
 
 Images of texture have been made by upscaling the texture to be of 32 by 32 pixels for items in line and 64 by 64 pixels for fish textures in the section of each fish and selecting a zone in the texture that includes all non empty pixels.-->
 
-Fathoms contains fish, that can be catched in different conditions, and have different properties.<br>
-Most fish species have an Aberration, a distorted variation that is generally rarer than the ordinary fish.<br>
+Fathoms contains a variety of fish with different properties that can be caught under many different conditions..<br>
+Most fish have an _**Aberration**_, a distorted, rarer variant of the fish with additional properties.<br>
 
-When loot is caught via fishing, Fathoms first define the type of loot, that can be either ordinary fish, Aberrations, junks, or treasures.<br>
-To define what loot is caught, Fathoms use Weight, the more Weight an entry has, the more chance it have to be selected if it's conditions to be available are fullfilled.<br>
-To define what loot is caught, Fathoms use Quality, that is affected by [Luck](https://minecraft.wiki/w/Luck).
+When loot is caught via fishing, the datapack first defines the type of loot: fish, junk, or treasure.<br>
+To select which type is chosen, Fathoms uses "weight". The more "weight" an entry has, the more chance it has to be selected (if its conditions to be available are fullfilled).<br>
+To define what loot item is caught, Fathoms uses quality, which is affected by [Luck](https://minecraft.wiki/w/Luck).
 
-By default, ordinary fish have 50 Weight and -1 Quality, Aberrations have 2 Weight and 1 Quality during daytime and 4 Weight and 2 Quality during nighttime, Junk have 15 Weight and -2 Quality and are uncatchable in Ancient Reservoirs, and Treasures have 2 Weight and 2 Quality. This can be affected by Baits.
+By default:
+* Fish have 50 weight and -1 quality.
+* Junk has 15 weight and -2 quality and is uncatchable in Ancient Reservoirs.
+* Aberrations have 2 weight and 1 quality at daytime, and 4 weight and 2 quality during nighttime
+* Treasure has 2 weight and 2 quality. 
+These values can be affected by Baits.
 
-When an ordinary fish is selected, the caught fish depends on the conditions to catch the fish, like the biomes that the fish is in, and on it's specific Weight and Quality property.<br>
-Aberrations do not use Weight, and so when an Aberration is selected, all of the Aberrations generally have the same chance to be caught.
+When an ordinary fish is selected, the caught fish depends on the biome, moon phase, and the weight and quality properties.<br>
+Aberrations do not have weight, so when an Aberration is selected, all of the Aberrations in a given area generally have the same chance to be caught.
 
 <details>
-<summary>This text can be expended to show the list of Treasure fishing loot.</summary>
+<summary>Treasure Loot</summary>
 
-Without specific conditions, in all biomes:
+All Biomes:
 - <img src="assets/nautilus_shell.png" align="absmiddle"> Nautilus Shell, with 12 Weight.
 - <img src="assets/name_tag.png" align="absmiddle"> Name Tag, with 6 Weight.
 - <img src="assets/enchanted_book.png" align="absmiddle"> Enchanted Book enchanted with a level from 10 to 20 with the enchantments that generated loot can commonly have, with 2 Weight.
 
-In the biomes Deep Frozen Ocean, Deep Cold Ocean, Deep Ocean, Deep Lukewarm Ocean, Frozen Ocean, Ocean, Cold Ocean, Lukewarm Ocean, and Warm Ocean:
+All Ocean Biomes:
 - <img src="assets/message_in_a_bottle.png" align="absmiddle"> Message in a Bottle of Ocean, with 7 Weight.
 
-In the biome Rocky Waters:
+Rocky Waters:
 - <img src="assets/message_in_a_bottle.png" align="absmiddle"> Message in a Bottle of Rocky Waters, with 7 Weight.
 
-In the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky Waters:
+Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky Waters:
 - <img src="assets/conch_shell.png" align="absmiddle"> Love Conch Shell, with 2 Weight.
 - <img src="assets/conch_shell.png" align="absmiddle"> Predict Conch Shell, with 2 Weight.  
 - <img src="assets/conch_shell.png" align="absmiddle"> Return Conch Shell, with 2 Weight.
@@ -39,20 +44,20 @@ In the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky 
 </details><br>
 
 <details>
-<summary>This text can be expended to show the list of Junk fishing loot.</summary>
+<summary>Junk Loot</summary>
 
-Without specific conditions, in all biomes:
+All Biomes:
 - <img src="assets/leather.png" align="absmiddle"> Leather, with 3 Weight.
 - <img src="assets/bone.png" align="absmiddle"> Bone, with 2 Weight.
 - <img src="assets/string.png" align="absmiddle"> String, with 3 Weight.
 - <img src="assets/ink_sac.png" align="absmiddle"> Ink Sac, with 2 Weight.
 - <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, with 2 Weight.
 
-In the biomes Swamp and Mangrove Swamp:
+Swamp Biomes:
 
 - <img src="assets/lily_pad.png" align="absmiddle"> Lily Pad, with 3 Weight.
 
-In the biomes Jungle, Sparse Jungle, and Bamboo Jungle:
+Jungle Biomes:
 
 - <img src="assets/bamboo.png" align="absmiddle"> Bamboo, with 2 Weight.
 
@@ -61,25 +66,33 @@ In the biomes Jungle, Sparse Jungle, and Bamboo Jungle:
 
 ***
 
-Fish can have a Family, that is either <img src="assets/solstice.png" align="absmiddle"> Solstice or <img src="assets/eclipse.png" align="absmiddle"> Eclipse, all fish that have a Family have a counterpart species that has the same conditions to be catched and the counterpart Family.
+Fish can have a **Family** that is either <img src="assets/solstice.png" align="absmiddle"> Solstice or <img src="assets/eclipse.png" align="absmiddle"> Eclipse. All fish that have a Family have a counterpart species that is caught under same conditions and has the other Family. Which Family of fish you catch is determined by the current moon phase.
 
-Fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family are catchable during <img src="assets/full_moon.png" align="absmiddle"> Full Moon, <img src="assets/waxing_gibbous.png" align="absmiddle"> Waxing Gibbous, <img src="assets/first_quarter.png" align="absmiddle"> First Quarter, <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent.
+<img src="assets/solstice.png" align="absmiddle"> Solstice Family
+* <img src="assets/full_moon.png" align="absmiddle"> Full Moon
+* <img src="assets/waxing_gibbous.png" align="absmiddle"> Waxing Gibbous
+* <img src="assets/first_quarter.png" align="absmiddle"> First Quarter
+* <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent
 
-Fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family are catchable during <img src="assets/new_moon.png" align="absmiddle"> New Moon, <img src="assets/waning_crescent.png" align="absmiddle"> Waning Crescent, <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter, <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous.
+<img src="assets/eclipse.png" align="absmiddle"> Eclipse Family
+* <img src="assets/new_moon.png" align="absmiddle"> New Moon
+* <img src="assets/waning_crescent.png" align="absmiddle"> Waning Crescent
+* <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter
+* <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous
 
 ***
 
-Fish can have an Essence, that can be <img src="assets/felicity.png" align="absmiddle"> Felicity that is associated to symbols of good luck, <img src="assets/mass.png" align="absmiddle"> Mass that is associated to largeness and high nutritional values, <img src="assets/cunning.png" align="absmiddle"> Cunning that is associated to the employment of irregular survival tactics, <img src="assets/stamina.png" align="absmiddle"> Stamina that is associated to strength, <img src="assets/vibrance.png" align="absmiddle"> Vibrance that is associated to colorfulness, and <img src="assets/abyssal.png" align="absmiddle"> Abyssal that is associated to extreme and unlikely locations. Essences have uses in [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals), and can affect the drops of chopping of Fish.
+Fish can also have an **Essence**. There are currently 6 Essences: <img src="assets/felicity.png" align="absmiddle"> Felicity, associated with prosperity and luck; <img src="assets/mass.png" align="absmiddle"> Mass, associated with size and nutritional value; <img src="assets/cunning.png" align="absmiddle"> Cunning, associated with unique survival tactics; <img src="assets/stamina.png" align="absmiddle"> Stamina, associated with strength; <img src="assets/vibrance.png" align="absmiddle"> Vibrance, associated with colorfulness; and <img src="assets/abyssal.png" align="absmiddle"> Abyssal, associated with extreme and unlikely locations. Essences are used when performing [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals) and can affect the loot from chopping fish.
 
 
 ***
 
-Some fish can be chopped by being placed on a <img src="assets/mangrove_chopping_block.png" align="absmiddle"> Chopping Block and cut using a Sword or an Axe, this drops loot.<br>
-Some mechanics, like Ornate Cleavers and the ritual Charm of Butchery, can modify the drops of chopping fish, the drops mentionned in this page are the base drops of chopping.
+Most fish can be chopped by placing them on a <img src="assets/mangrove_chopping_block.png" align="absmiddle"> Chopping Block and using a Sword or an Axe. This leaves behind loot.<br>
+While chopping loot can be modified through the use of Ornate Cleavers and the 'Charm of Butchery' Ritual, the drops listed on this page are the base values.
 
 <details>
-<summary>Fathoms have loot that all fish drop when chopped. This text can be expended to show the content of the generic chop loot.</summary>
-The generic chop loot have 5% chance to drop:
+<summary>Generic Chopping Loot</summary>
+There is a 5% chance for a generic loot item to drop. Which specific item will drop is determined by its weight.
 
 - 1 to 3 <img src="assets/iron_nugget.png" align="absmiddle"> Iron Nuggets, with 50 Weight.
 - 1 to 3 <img src="assets/gold_nugget.png" align="absmiddle"> Gold Nuggets, with 50 Weight.
@@ -87,15 +100,17 @@ The generic chop loot have 5% chance to drop:
 - 1 <img src="assets/prismarine_crystals.png" align="absmiddle"> Prismarine Cristals, with 50 Weight.
 - 1 <img src="assets/diamond.png" align="absmiddle"> Diamond, with 2 Weight.
 
-The generic chop loot separately have 2% chance to drop 1 <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
+There is a seperate, 2% chance to drop a 1 <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key from any fish.
 </details><br>
 
-Fish with the <img src="assets/mass.png" align="absmiddle"> Mass essence have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe.<br>
-Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double chances to drop items in the generic chop loot, and so have 4% chance to drop content of the first pool and 4% chance to drop a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
+Fish with the <img src="assets/mass.png" align="absmiddle"> Mass essence have a 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe.<br>
+Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double the chance to drop generic loot, so they have a 10% chance to drop items from the generic loot list and a 4% chance to drop a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
 
 ***
 
-Vanilla fish and their Aberrations have no Families and no Essences, and cannot be chopped, they are edible.
+Vanilla fish and their Aberrations have no Families, no Essences, cannot be chopped, and can be eaten.
+
+A small summary of where fish are generally found is provided in each entry. If you would like more specific information on the exact biomes they can be found in and their loot table weight, there is a dropdown menu alongsside the summary.
 
 **********
 
@@ -107,8 +122,8 @@ Vanilla fish and their Aberrations have no Families and no Essences, and cannot 
 The Cod is a global [vanilla](https://minecraft.wiki/w/Raw_Cod) fish.
 
 <details>
-<summary>Cod are generally catchable in oceans, and have a Weight of 30.</summary>
-Cod are catchable in the following biomes:
+<summary>Cod are found in oceans.</summary>
+Catchable Biomes:
 
 - Deep Frozen Ocean
 - Deep Cold Ocean
@@ -124,6 +139,8 @@ Cod are catchable in the following biomes:
 - Stony Shore
 - Rocky Waters
 
+Weight: 30
+
 </details><br>
 
 Cod have no essences and are non-choppable.
@@ -133,7 +150,7 @@ Cod can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 #### <img src="assets/aberration.png" align="absmiddle"> Wispy Cod <img src="assets/wispy_cod_texture.png" align="absmiddle">
 The Wispy Cod is the Aberration of the Cod, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Wispy Cod have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Slowness for 5 seconds.
+Wispy Cod have no essences and are non-choppable, but they can be eaten to create a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart and give Slowness I for 5 seconds.
 
 *****
 
@@ -141,8 +158,8 @@ Wispy Cod have no essences and are non choppable, they can be eaten to generate 
 The Salmon is a global [vanilla](https://minecraft.wiki/w/Raw_Salmon) fish.
 
 <details>
-<summary>Salmon are generally catchable in rivers, cold oceans, and swamps, and have a Weight of 30.</summary>
-Salmon are catchable in the following biomes:
+<summary>Salmon are found in rivers, cold oceans, and swamps.</summary>
+Catchable Biomes:
 
 - River
 - Frozen River
@@ -153,6 +170,8 @@ Salmon are catchable in the following biomes:
 - Swamp
 - Mangrove Swamp
 
+Weight: 30
+
 </details><br>
 
 Salmon have no essences and are non-choppable.
@@ -162,39 +181,37 @@ Salmon can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 #### <img src="assets/aberration.png" align="absmiddle"> Torn Salmon <img src="assets/torn_salmon_texture.png" align="absmiddle">
 The Torn Salmon is the Aberration of the Salmon, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Torn Salmon have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Instant Damage.
+Torn Salmon have no essences and are non-choppable, but they can be eaten to create a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart and give Instant Damage I.
 
 *****
 
 ### Tropical Fish <img src="assets/tropical_fish_texture.png" align="absmiddle">
 The Tropical Fish is a global [vanilla](https://minecraft.wiki/w/Tropical_Fish_(item)) fish.
 
-Tropical Fish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Mangrove Swamp, and Lush Caves. Tropical Fish have a Weight of 2.
+Tropical Fish are catchable in Lukewarm Oceans, Deep Lukewarm Oceans, Warm Oceans, Mangrove Swamps, and Lush Caves with a weight of 2.
 
-Tropical Fish have no essences and are non choppable.
+Tropical Fish have no essences and are non-choppable.
 
 Tropical Fish can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Jesterfish <img src="assets/jesterfish_texture.png" align="absmiddle">
 The Jesterfish is the Aberration of the Tropical Fish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Jesterfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
-
-Jesterfish can be used to brew potions and have the same effect as Fermented Spider Eyes.
+Jesterfish have no essences and are non-choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. They can also be used in brewing to have the same effect as a Fermented Spider Eye.
 
 *****
 
 ### Pufferfish <img src="assets/pufferfish_texture.png" align="absmiddle">
 The Pufferfish is a global [vanilla](https://minecraft.wiki/w/Pufferfish_(item)) fish.
 
-Pufferfish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, and Warm Ocean. Tropical Fish have a Weight of 10.
+Pufferfish are catchable in Lukewarm Oceans, Deep Lukewarm Oceans, and Warm Oceans. Tropical Fish with a weight of 10.
 
 Pufferfish have no essences and are non choppable.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Shimmerspine Pufferfish <img src="assets/shimmerspine_pufferfish_texture.png" align="absmiddle">
 The Shimmerspine Pufferfish is the Aberration of the Pufferfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Shimmerspine Pufferfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Wither II for 30 seconds, Blindless for 30 seconds, and Bad Luck II for 60 seconds.
+Shimmerspine Pufferfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart and give Wither II for 30 seconds, Blindness for 30 seconds, and Bad Luck II for 60 seconds.
 
 *****
 
@@ -202,8 +219,8 @@ Shimmerspine Pufferfish have no essences and are non choppable, they can be eate
 The Carp is a fish of the <img src="assets/solstice.png" align="absmiddle"> Solstice family that has the <img src="assets/felicity.png" align="absmiddle"> Felicity essence.
 
 <details>
-<summary>Carp are generally catchable in biomes of freshwater, are catchable in any biomes that have no other fish specifically assigned, and have a Weight of 30.</summary>
-Carp are catchable in the following biomes:
+<summary>Carp are found in a variety of biomes and biomes with no other specified fish.</summary>
+Catchable Biomes:
 
 - Dark Forest
 - Grove
@@ -218,27 +235,29 @@ Carp are catchable in the following biomes:
 - Cherry Grove
 - Oasis
 
-Carp are also catchable in all biomes that have no other fish specifically assigned.
+Weight: 30
+
+Carp are also catchable in all biomes that have no other fish specifically assigned, such as the Plains biome.
 
 </details><br>
 
-When chopped, Carp drop 1 generic chop loot boosted by the Felicity essence, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 3 experience points.
+When chopped, Carp will drop generic chopping loot (10% chance), 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 3 experience points.
 
 The counterpart of the Carp is the Bass.
 
-Carp have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Carp were added in Version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Man-Faced Carp <img src="assets/man_faced_carp_texture.png" align="absmiddle"> <img src="assets/man_faced_carp_model.png" align="absmiddle">
 The Man-Faced Carp is the Aberration of the Carp, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-When chopped, Man-Faced Carp drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chop loot boosted by the Felicity essence, 1 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 15 experience points.
+When chopped, Man-Faced Carp drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chopping loot (10%), 1 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 15 experience points.
 ***
 
 ### Bass <img src="assets/bass_texture.png" align="absmiddle"> <img src="assets/bass_model.png" align="absmiddle">
 The Bass is a fish of the <img src="assets/eclipse.png" align="absmiddle"> Eclipse family that has the <img src="assets/mass.png" align="absmiddle"> Mass essence.
 
 <details>
-<summary>Bass are generally catchable in biomes of freshwater, are catchable in any biomes that have no other fish specifically assigned, and have a Weight of 30.</summary>
+<summary>Bass are found in a variety of biomes and biomes with no other specified fish.</summary>
 Bass are catchable in the following biomes:
 
 - Dark Forest
@@ -254,20 +273,22 @@ Bass are catchable in the following biomes:
 - Cherry Grove
 - Oasis
 
+Weight: 30
+
 Bass are also catchable in all biomes that have no other fish specifically assigned.
 
 </details><br>
 
-When chopped, Bass drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, have 25% chance to drop 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe, and drop 3 experience points.
+When chopped, Bass drop 1 generic chopping loot (5%), 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, have a 25% chance to drop 1 <img src="assets/fish_fillet.png" align="absmiddle"> additional Fish Fillet, have a 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe, and drop 3 experience points.
 
 The counterpart of the Bass is the Carp.
 
-Bass have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Bass were added in Version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Bottomless Bass <img src="assets/bottomless_bass_texture.png" align="absmiddle"> <img src="assets/bottomless_bass_model.png" align="absmiddle">
 The Bottomless Bass is the Aberration of the Bass, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-When chopped, Bottomless Bass drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chop loot, 2 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Fleshes, and 15 experience points.
+When chopped, Bottomless Bass drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chopping loot (5%), 2 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 15 experience points.
 
 *****
 
