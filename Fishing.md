@@ -81,12 +81,12 @@ The Family of fish that is catchable is determined by the moon phase.
 ***
 
 Fish can have an **Essence**. There are currently 6 different Essences:
-- <img src="assets/felicity.png" align="absmiddle"> Felicity that is associated to symbols of good luck
-- <img src="assets/mass.png" align="absmiddle"> Mass that is associated to largeness and high nutritional values
-- <img src="assets/cunning.png" align="absmiddle"> Cunning that is associated to the employment of irregular survival tactics
-- <img src="assets/stamina.png" align="absmiddle"> Stamina that is associated to strength
-- <img src="assets/vibrance.png" align="absmiddle"> Vibrance that is associated to colorfulness
-- <img src="assets/abyssal.png" align="absmiddle"> Abyssal that is associated to extreme and unlikely locations.
+- <img src="assets/felicity.png" align="absmiddle"> Felicity, which is associated to symbols of good luck
+- <img src="assets/mass.png" align="absmiddle"> Mass, which is associated to largeness and high nutritional values
+- <img src="assets/cunning.png" align="absmiddle"> Cunning, which is associated to the employment of irregular survival tactics
+- <img src="assets/stamina.png" align="absmiddle"> Stamina, which is associated to strength
+- <img src="assets/vibrance.png" align="absmiddle"> Vibrance, which is associated to colorfulness
+- <img src="assets/abyssal.png" align="absmiddle"> Abyssal, which is associated to extreme and unlikely locations.
 
 Essences have uses to perform [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals), and can affect the drops of chopping fish.
 
@@ -245,7 +245,7 @@ When chopped, Carp drop 1 generic chop loot boosted by the Felicity essence, 1 <
 
 The counterpart of the Carp is the Bass.
 
-Carp have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Carp were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Man-Faced Carp <img src="assets/man_faced_carp_texture.png" align="absmiddle"> <img src="assets/man_faced_carp_model.png" align="absmiddle">
 The Man-Faced Carp is the Aberration of the Carp, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -281,7 +281,7 @@ When chopped, Bass drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png"
 
 The counterpart of the Bass is the Carp.
 
-Bass have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Bass were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Bottomless Bass <img src="assets/bottomless_bass_texture.png" align="absmiddle"> <img src="assets/bottomless_bass_model.png" align="absmiddle">
 The Bottomless Bass is the Aberration of the Bass, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -299,7 +299,7 @@ When chopped, Catfish drop 1 generic chop loot, 2 <img src="assets/fish_fillet.p
 
 The counterpart of the Catfish is the Trout.
 
-Catfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Catfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Obsidian Catfish <img src="assets/obsidian_catfish_texture.png" align="absmiddle"> <img src="assets/obsidian_catfish_model.png" align="absmiddle">
 The Obsidian Catfish is the Aberration of the Catfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -317,7 +317,7 @@ When Chopped, Trout drop 1 generic chop loot boosted by the Felicity essence, 2 
 
 The counterpart of the Trout is the Catfish.
 
-Trout have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Trout were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Mouthful Trout <img src="assets/mouthful_trout_texture.png" align="absmiddle"> <img src="assets/mouthful_trout_model.png" align="absmiddle">
 The Mouthful Trout is the Aberration of the Trout, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -335,7 +335,7 @@ When chopped, Bream drop 1 generic chop loot boosted by the Felicity essence, 1 
 
 The counterpart of the Bream is the Walleye.
 
-Bream have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Bream were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Gleaming Bream <img src="assets/gleaming_bream_texture.png" align="absmiddle"> <img src="assets/gleaming_bream_model.png" align="absmiddle">
 The Gleaming Bream is the Aberration of the Bream, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -353,7 +353,7 @@ When chopped, Walleyes drop 1 generic chop loot, 1 <img src="assets/fish_fillet.
 
 The counterpart of the Walleye is the Bream.
 
-Walleyes have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Walleyes were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Lobotom-Eye <img src="assets/lobotom_eye_texture.png" align="absmiddle"> <img src="assets/lobotom_eye_model.png" align="absmiddle">
 The Lobotom-Eye is the Aberration of the Walleye, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -375,7 +375,7 @@ Minnows are baits that have 50% Bait Consumption Chance, give +1 Fish Reel Chanc
 
 Minnow are edible, they restore 2 Nutrition and 4 Saturation and can be eaten in 0.8 seconds, so half the time that food commonly takes to be consummed.
 
-Minnows have been added to Fathoms in version 1.1 - "World Tour".
+Minnows were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Spider Minnow <img src="assets/spider_minnow_texture.png" align="absmiddle">
 The Spider Minnow is the Aberration of the Minnow, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -417,7 +417,7 @@ When chopped, Tuna drop 1 generic chop loot, 2 <img src="assets/fish_fillet.png"
 
 The counterpart of the Tuna is the Red Snapper.
 
-Tuna have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Tuna were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Sporing Tuna <img src="assets/sporing_tuna_texture.png" align="absmiddle"> <img src="assets/sporing_tuna_model.png" align="absmiddle">
 The Sporing Tuna is the Aberration of the Tuna, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -453,7 +453,7 @@ When chopped, Red Snappers drop 1 generic chop loot, 2 <img src="assets/fish_fil
 
 The counterpart of the Red Snapper is the Tuna.
 
-Red Snappers have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Red Snappers were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Eyeballer Jones <img src="assets/eyeballer_jones_texture.png" align="absmiddle"> <img src="assets/eyeballer_jones_model.png" align="absmiddle">
 The Eyeballer Jones is the Aberration of the Red Snapper, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -480,7 +480,7 @@ When chopped, Halibut drop 1 generic chop loot, 1 <img src="assets/fish_fillet.p
 
 The counterpart of the Halibut is the Tilapia.
 
-Halibut have been added to Fathoms in version 1.1 - "World Tour".
+Halibut were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Crystal Halibut <img src="assets/crystal_halibut_texture.png" align="absmiddle"> <img src="assets/crystal_halibut_model.png" align="absmiddle">
 The Crystal Halibut is the Aberration of the Halibut, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -507,7 +507,7 @@ When chopped, Tilapia drop 1 generic chop loot, 2 <img src="assets/fish_fillet.p
 
 The counterpart of the Tilapia is the Halibut.
 
-Tilapia have been added to Fathoms in version 1.1 - "World Tour".
+Tilapia were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Radiant Tilapia <img src="assets/radiant_tilapia_texture.png" align="absmiddle"> <img src="assets/radiant_tilapia_model.png" align="absmiddle">
 The Radiant Tilapia is the Aberration of the Tilapia, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -545,7 +545,7 @@ Shrimp are baits that have 75% Bait Consumption Chance, give +3 Fish Reel Chance
 
 Shrimp are edible, they restore 4 Nutrition and 10 Saturation and can be eaten in 0.8 seconds, so half the time that food commonly takes to be consummed.
 
-Shrimp have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Shrimp were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Ghost Shrimp <img src="assets/ghost_shrimp_texture.png" align="absmiddle">
 The Ghost Shrimp is the Aberration of the Shrimp, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -569,7 +569,7 @@ When chopped, Anglerfish drop 1 generic chop loot, 1 <img src="assets/fish_fille
 
 The counterpart of the Anglerfish is the Eel.
 
-Anglerfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Anglerfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Tanglerfish <img src="assets/tanglerfish_texture.png" align="absmiddle"> <img src="assets/tanglerfish_model.png" align="absmiddle">
 The Tanglerfish is the Aberration of the Anglerfish, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -589,7 +589,7 @@ When chopped, Eels drop 1 generic chop loot, 1 <img src="assets/rotten_flesh.png
 
 The counterpart of the Eel is the Anglerfish.
 
-Eels have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Eels were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Volt Eel <img src="assets/volt_eel_texture.png" align="absmiddle"> <img src="assets/volt_eel_model.png" align="absmiddle">
 The Volt Eel is the Aberration of the Eel, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -631,7 +631,7 @@ When chopped, Perch drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png
 
 The counterpart of the Perch is the Pike.
 
-Perch have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Perch were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Feathered Perch <img src="assets/feathered_perch_texture.png" align="absmiddle"> <img src="assets/feathered_perch_model.png" align="absmiddle">
 The Feathered Perch is the Aberration of the Perch, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -671,7 +671,7 @@ When chopped, Pike drop 1 generic chop loot, 2 <img src="assets/fish_fillet.png"
 
 The counterpart of the Pike is the Perch.
 
-Pike have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Pike were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Gnashing Pike <img src="assets/gnashing_pike_texture.png" align="absmiddle"> <img src="assets/gnashing_pike_model.png" align="absmiddle">
 The Gnashing Pike is the Aberration of the Pike, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -706,7 +706,7 @@ When chopped, Char drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png"
 
 The counterpart of the Char is the Flounder.
 
-Char have been added to Fathoms in version 1.1 - "World Tour".
+Char were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Charred Char <img src="assets/charred_char_texture.png" align="absmiddle"> <img src="assets/charred_char_model.png" align="absmiddle">
 The Charred Char is the Aberration of the Char, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -741,7 +741,7 @@ When chopped, Flounders drop 1 generic chop loot boosted by the Felicity essence
 
 The counterpart of the Flounder is the Char.
 
-Flounders have been added to Fathoms in version 1.1 - "World Tour".
+Flounders were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Floundry <img src="assets/floundry_texture.png" align="absmiddle"> <img src="assets/floundry_model.png" align="absmiddle">
 The Floundry is the Aberration of the Flounder, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -771,7 +771,7 @@ When chopped, Gars drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png"
 
 The counterpart of the Gar is the Arapaima.
 
-Gars have been added to Fathoms in version 1.1 - "World Tour".
+Gars were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Scarred Gar <img src="assets/scarred_gar_texture.png" align="absmiddle"> <img src="assets/scarred_gar_model.png" align="absmiddle">
 The Scarred Gar is the Aberration of the Gar, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -799,7 +799,7 @@ When chopped, Arapaima drop 1 generic chop loot, 2 <img src="assets/fish_fillet.
 
 The counterpart of the Arapaima is the Gar.
 
-Arapaima have been added to Fathoms in version 1.1 - "World Tour".
+Arapaima were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Flayed Arapaima <img src="assets/flayed_arapaima_texture.png" align="absmiddle"> <img src="assets/flayed_arapaima_model.png" align="absmiddle">
 The Flayed Arapaima is the Aberration of the Arapaima, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
@@ -815,7 +815,7 @@ Koi are catchable in the biome Cherry Grove, and have a Weight of 30.
 
 When chopped, Koi drop 1 generic chop loot boosted by the Felicity essence, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 10 experience points.
 
-Koi have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Koi were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Decomposing Koi <img src="assets/decomposing_koi_texture.png" align="absmiddle"> <img src="assets/decomposing_koi_model.png" align="absmiddle">
 The Decomposing Koi is the Aberration of the Koi, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -831,7 +831,7 @@ Angelfish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, and W
 
 When chopped, Angelfish drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 10 experience points.
 
-Angelfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Angelfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Ichthys <img src="assets/ichthys_texture.png" align="absmiddle"> <img src="assets/ichthys_model.png" align="absmiddle">
 The Ichthys is the Aberration of the Angelfish, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -849,7 +849,7 @@ Amberjacks are catchable in the biome Pale Garden, and have a Weight of 5.
 
 When chopped, Amberjacks drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 10 experience points.
 
-Amberjacks have been added to Fathoms in version 1.1 - "World Tour".
+Amberjacks were added to Fathoms in version 1.1 - "World Tour".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Entombed Amberjack <img src="assets/entombed_amberjack_texture.png" align="absmiddle"> <img src="assets/entombed_amberjack_model.png" align="absmiddle">
 The Entombed Amberjack is the Aberration of the Amberjack, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -867,7 +867,7 @@ Lobsters have a tough shell that prevents them to be chopped by certain tools, t
 
 When chopped, Lobsters drop 1 generic chop loot, 1 <img src="assets/lobster_tail.png" align="absmiddle"> Lobster Tail, have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe, and drop 10 experience points.
 
-Lobsters have been added to Fathoms in version 1.1 - "World Tour".
+Lobsters were added to Fathoms in version 1.1 - "World Tour".
 
 #### Blue Lobster <img src="assets/blue_lobster_texture.png" align="absmiddle"><img src="assets/blue_lobster_model.png" align="absmiddle">
 The Blue Lobster is a variant of the Lobster, its rarity is <span style="color: #FF55FF;">Epic</span>.
@@ -899,7 +899,7 @@ When chopped, Nautilurks drop 1 <img src="assets/tell_tale_heart.png" align="abs
 
 Nautilurks have no ordinary equivalents.
 
-Nautilurks have been added to Fathoms in version 1.1 - "World Tour".
+Nautilurks were added to Fathoms in version 1.1 - "World Tour".
 
 *****
 
@@ -912,7 +912,7 @@ When chopped, Carcinomalocari drop 1 <img src="assets/tell_tale_heart.png" align
 
 Carcinomalocari have no ordinary equivalents.
 
-Carcinomalocari have been added to Fathoms in version 1.1 - "World Tour".
+Carcinomalocari were added to Fathoms in version 1.1 - "World Tour".
 
 *****
 
@@ -927,7 +927,7 @@ Pupfish have no Aberration.
 
 Pupfish are inspired by the [Devils Hole pupfish, *Cyprinodon diabolis*](https://en.wikipedia.org/wiki/Devils_Hole_pupfish).
 
-Pupfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
+Pupfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 *****
 
@@ -940,7 +940,7 @@ When chopped, Pupfish drop 1 generic chop loot, 1 <img src="assets/fish_fillet.p
 
 Tripodfish have no Aberration.
 
-Tripodfish have been added to Fathoms in version 1.1 - "World Tour".
+Tripodfish were added to Fathoms in version 1.1 - "World Tour".
 
 *****
 
@@ -964,7 +964,7 @@ Swordfish have properties of sword and have similar combat attributes to Stone S
 
 Swordfish are edible, they damage entities that eat them, the damages are increased by the Sharpness enchantment.
 
-The compatibility with Swordfish and the addition of Bronzejaw Swordfish have been added to Fathoms in version 1.0 - "Dredge the Depths".
+The compatibility with Swordfish and the addition of Bronzejaw Swordfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 #### <img src="assets/aberration.png" align="absmiddle"> Bronzejaw Swordfish <img src="assets/bronzejaw_swordfish_texture.png" align="absmiddle">
 The Bronzejaw Swordfish is the Aberration of the Swordfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
