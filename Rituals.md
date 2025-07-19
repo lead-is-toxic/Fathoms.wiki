@@ -16,19 +16,19 @@ The language that appears on the Sunken Scrawls is called Tombglyph. Community t
 
 ### Rite of Fortune
 
-| **Location** | **Number** |
-| :--------: | :--------: |
-| Ocean | 1/4 |
+This ritual requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences and no specific family.
 
-This ritual is not associated with a family. It requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences.
+| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
+| :--------: | :--------: |
+| None | **Luck I** for 5 Minutes |
+| One | **Luck II** for 7 Minutes 30 Seconds |
+| Two | **Luck III** for 10 Minutes |
 
 ![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
 
-| Abberation Count | Effect |
+| **Location** | **Number** |
 | :--------: | :--------: |
-| None | **Luck I** for 5 Minutes |
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | **Luck II** for 7 Minutes 30 Seconds |
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"><img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | **Luck III** for 10 Minutes |
+| Ocean | 1/4 |
 
 The Tombglyph on this scrawl reads: **"GARGANTUA"**
 
@@ -36,13 +36,7 @@ The Tombglyph on this scrawl reads: **"GARGANTUA"**
 
 ### Rain Dance
 
-| **Location** | **Number** |
-| :--------: | :--------: |
-| Ocean | 2/4 |
-
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family. It requires 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence.
-
-![image](https://github.com/user-attachments/assets/f1db32dd-2569-4a9a-8c3c-22e6d700ddb4) ![image](https://github.com/user-attachments/assets/851962c3-910f-44b8-919e-0ae17137a9ad)
 
 | Abberation Count | Effect |
 | :--------: | :--------: |
@@ -50,6 +44,12 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | **Rain** for 10 Minutes |
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"><img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | **Rain** for 15 Minutes |
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"><img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"><img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | **Thunder** for 10 Minutes |
+
+![image](https://github.com/user-attachments/assets/f1db32dd-2569-4a9a-8c3c-22e6d700ddb4) ![image](https://github.com/user-attachments/assets/851962c3-910f-44b8-919e-0ae17137a9ad)
+
+| **Location** | **Number** |
+| :--------: | :--------: |
+| Ocean | 2/4 |
 
 The Tombglyph on this scrawl reads: **"HARBINGER"**
 
