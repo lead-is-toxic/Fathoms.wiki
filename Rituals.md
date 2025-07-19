@@ -106,9 +106,9 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"COWARDICE"**
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family. It requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences, 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
-Cpnjure Beasts spawns monsters in a large 64x64 area centered on the idol. The idol will select positions randomly and summon a monster at those points. At each position, there is a 30% chance for a **Zombie**, a 25% chance for a **Creeper**, a 20% chance for a **Skeleton**, a 20% chance for a **Spider**, and a 5% chance for an **Enderman**. 
+Conjure Beasts spawns monsters in a large 64x64 area centered on the idol. The idol will select positions randomly and summon a monster at those points. At each position, there is a 30% chance for a **Zombie**, a 25% chance for a **Creeper**, a 20% chance for a **Skeleton**, a 20% chance for a **Spider**, and a 5% chance for an **Enderman**. 
 
-If the selected position is in water, a Drowned will be spawned instead of any other monster. If it is raining at the selected position, Endermen will not be spawned. Zombies, Skeletons, and Drowned spawned by the ritual will wear trimmed **Turtle Helmets** that cannot drop.
+If the selected position is in water, a Drowned will be spawned instead of any other monster. If it is raining at the selected position, Endermen will not be spawned. Zombies, Skeletons, and Drowned will wear trimmed **Turtle Helmets** that cannot drop.
 
 The level of Conjure Beasts will determine the amount of mobs that are spawned. The higher the level, the more mobs that spawn.
 
