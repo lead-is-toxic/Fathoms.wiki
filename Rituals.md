@@ -10,7 +10,7 @@ Rituals require a specific combination or "recipe" of essences in order to be pe
 
 Using Aberrations in rituals will increase the power of their effects. The effect varies by ritual.
 
-The language that appears on the Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
+The language that appears on the Sunken Scrawls is called Tombglyph. It replaces letters in the english alphabet with custom symbols. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
 
 ***
 
@@ -30,7 +30,7 @@ This ritual requires 2 <img src="https://github.com/user-attachments/assets/f305
 | :--------: | :--------: |
 | Ocean | 1/4 |
 
-The Tombglyph on this scrawl reads: **"GARGANTUA"**
+The Tombglyph on this Sunken Scrawl appears to say: **"GARGANTUA"**
 
 ***
 
@@ -51,7 +51,7 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 | :--------: | :--------: |
 | Ocean | 2/4 |
 
-The Tombglyph on this scrawl reads: **"HARBINGER"**
+The Tombglyph on this Sunken Scrawl appears to say: **"HARBINGER"**
 
 ***
 
@@ -73,7 +73,7 @@ For each level of Charm of Butchery, chopping fish within 32 blocks of the aberr
 | :--------: | :--------: |
 | Ocean | 3/4 |
 
-The Tombglyph on this scrawl reads: **"WRINKLE"**
+The Tombglyph on this Sunken Scrawl appears to say: **"WRINKLE"**
 
 ***
 
@@ -96,7 +96,7 @@ Morph Steed transforms the tamed horse nearest to the Aberration Idol within a d
 | :--------: | :--------: |
 | Ocean | 4/4 |
 
-The Tombglyph on this scrawl reads: **"COWARDICE"**
+The Tombglyph on this Sunken Scrawl appears to say: **"COWARDICE"**
 
 ***
 
@@ -124,7 +124,7 @@ The level of Conjure Beasts will determine the amount of mobs that are spawned. 
 | :--------: | :--------: |
 | Rocky Waters | 1/2 |
 
-The Tombglyph on this scrawl reads: **"ERUPTION"**
+The Tombglyph on this Sunken Scrawl appears to say: **"ERUPTION"**
 
 ***
 
@@ -148,8 +148,23 @@ Divine Gift creates a variable amount of **Bejeweled Magnets** upon completion o
 | :--------: | :--------: |
 | Rocky Waters | 2/2 |
 
-The Tombglyph on this scrawl reads: **"CONSERVATORY"**
+The Tombglyph on this Sunken Scrawl appears to say: **"CONSERVATORY"**
 
 ***
+### Version History
 
-**Updated for Fathoms 1.1 - "World Tour"**
+**Version 1.0** - "Dredge the Depths"
+
+Added the following rituals:
+- **Rite of Fortune**
+- **Rain Dance**
+- **Charm of Butchery**
+- **Morph Steed**
+- **Conjure Beasts**
+- **Divine Gift**
+
+**Version 1.1** - "World Tour"
+* **Rite of Fortune** and **Charm of Butchery** no longer have family requirements.
+* Essence combinations with no associated ritual will now cause the Aberration Idol to return a Tell-Tale Heart.
+
+***
