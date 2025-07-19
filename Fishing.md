@@ -197,7 +197,7 @@ Tropical Fish can be used to craft <img src="assets/chum.png" align="absmiddle">
 #### <img src="assets/aberration.png" align="absmiddle"> Jesterfish <img src="assets/jesterfish_texture.png" align="absmiddle">
 The Jesterfish is the Aberration of the Tropical Fish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Jesterfish have no essences and are non-choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. They can also be used in brewing to have the same effect as a Fermented Spider Eye.
+Jesterfish have no essences and are non-choppable, but they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. They can also be used in brewing to have the same effect as a Fermented Spider Eye.
 
 *****
 
@@ -211,7 +211,7 @@ Pufferfish have no essences and are non choppable.
 #### <img src="assets/aberration.png" align="absmiddle"> Shimmerspine Pufferfish <img src="assets/shimmerspine_pufferfish_texture.png" align="absmiddle">
 The Shimmerspine Pufferfish is the Aberration of the Pufferfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
-Shimmerspine Pufferfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart and give Wither II for 30 seconds, Blindness for 30 seconds, and Bad Luck II for 60 seconds.
+Shimmerspine Pufferfish have no essences and are non choppable, but they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart and give Wither II for 30 seconds, Blindness for 30 seconds, and Bad Luck II for 60 seconds.
 
 *****
 
@@ -245,12 +245,12 @@ When chopped, Carp will drop generic chopping loot (10% chance), 1 <img src="ass
 
 The counterpart of the Carp is the Bass.
 
-Carp were added in Version 1.0 - "Dredge the Depths".
-
 #### <img src="assets/aberration.png" align="absmiddle"> Man-Faced Carp <img src="assets/man_faced_carp_texture.png" align="absmiddle"> <img src="assets/man_faced_carp_model.png" align="absmiddle">
 The Man-Faced Carp is the Aberration of the Carp, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
 When chopped, Man-Faced Carp drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chopping loot (10%), 1 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 15 experience points.
+
+Carp and Man-Faced Carp were added in Version 1.0 - "Dredge the Depths".
 ***
 
 ### Bass <img src="assets/bass_texture.png" align="absmiddle"> <img src="assets/bass_model.png" align="absmiddle">
@@ -283,13 +283,12 @@ When chopped, Bass drop 1 generic chopping loot (5%), 1 <img src="assets/fish_fi
 
 The counterpart of the Bass is the Carp.
 
-Bass were added in Version 1.0 - "Dredge the Depths".
-
 #### <img src="assets/aberration.png" align="absmiddle"> Bottomless Bass <img src="assets/bottomless_bass_texture.png" align="absmiddle"> <img src="assets/bottomless_bass_model.png" align="absmiddle">
 The Bottomless Bass is the Aberration of the Bass, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
 
 When chopped, Bottomless Bass drop 1 <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, 1 generic chopping loot (5%), 2 <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, and 15 experience points.
 
+Bass and Bottomless Bass were added in Version 1.0 - "Dredge the Depths".
 *****
 
 ### Catfish <img src="assets/catfish_texture.png" align="absmiddle"> <img src="assets/catfish_model.png" align="absmiddle">
