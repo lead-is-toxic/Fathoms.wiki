@@ -2,7 +2,7 @@
 
 Images of texture have been made by upscaling the texture to be of 32 by 32 pixels for items in line and 64 by 64 pixels for fish textures in the section of each fish and selecting a zone in the texture that includes all non empty pixels.-->
 
-Fathoms contains fish, that can be catched in different conditions, and have different properties.<br>
+Fathoms contains a collection of fish that can be caught in different conditions, and have different properties.<br>
 Most fish species have an **Aberration**, a distorted variation that is generally rarer than the ordinary fish, and that have particular properties.<br>
 
 When loot is caught via fishing, Fathoms first defines the type of loot, that can be either ordinary fish, Aberration, junk, or treasure.<br>
