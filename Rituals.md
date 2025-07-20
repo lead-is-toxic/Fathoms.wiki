@@ -10,8 +10,6 @@ Sacrificing Aberrations in a ritual will increase the power of its effects.
 
 The texts that appear on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls are written in english in Tombglyph alphabet. Community translations of the text on each Sunken Scrawl are provided in this page, however these translations are not guaranteed to be correct.
 
-The language that appears on Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided, but these translations are not guaranteed to be correct.
-
 ***
 
 ### Rite of Fortune
