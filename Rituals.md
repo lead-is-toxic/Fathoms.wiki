@@ -6,7 +6,7 @@ Rituals require a specific combination of **Essences** to be performed. The requ
 
 Combinations of Essences that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. The fish sacrificed to the Aberration Idol **will not be returned**.
 
-Sacrificing Aberrations in a ritual will increase the power of its effects.
+Sacrificing <img src="assets/aberration.png" align="absmiddle"> Aberrations in a ritual will increase the power of its effects.
 
 The texts that appear on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls are written in english in Tombglyph alphabet. Community translations of the text on each Sunken Scrawl are provided in this page, however these translations are not guaranteed to be correct.
 
