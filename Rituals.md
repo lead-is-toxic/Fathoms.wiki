@@ -25,7 +25,6 @@ Rite of Fortune gives the player who completed the Ritual the **Luck** effect fo
 | Two | **Luck III** for 10 Minutes |
 
 ![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
-![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
 
 
 The Sunken Scrawl of Rite of Fortune is the Sunken Scrawl 1/4 of Ocean.
@@ -82,7 +81,6 @@ Each level of Charm of Butchery provides 50% chance to drop an **additional chop
 | Two | **Level Three** for 20 minutes |
 
 ![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
-![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
 
 The Sunken Scrawl of Charm of Butchery is the Sunken Scrawl 3/4 of Ocean.
@@ -101,14 +99,6 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "WRINKLE".
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice Family and requires 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina Essence and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass Essence. 
 
-Morph Steed transforms the tamed horse nearest to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a variable length of time.
-
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
-| :--------: | :--------: |
-| None | **Transformation** for 15 Minutes |
-| One | **Transformation** for 30 Minutes |
-| Two | **Transformation** for 45 Minutes |
-| Three | **Transformation** for 1 Hour |
 Morph Steed transforms the tamed horse nearest to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a variable length of time.
 
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
