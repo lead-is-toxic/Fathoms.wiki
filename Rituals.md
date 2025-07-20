@@ -4,7 +4,7 @@ Rituals can be associated with a **Family**, indicated by the <img src="assets/s
 
 Rituals require a specific combination of **Essences** to be performed. The required Essences are indicated by the symbols at the bottom of each ritual's <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawl. After conveying Essences to an Aberration Idol, players may give the Aberration Idol a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart to finalise the ritual.
 
-Combinations of Essences that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. The fish sacrificed to the Aberration idol **will not be returned**.
+Combinations of Essences that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. The fish sacrificed to the Aberration Idol **will not be returned**.
 
 Sacrificing Aberrations in a ritual will increase the power of its effects.
 
