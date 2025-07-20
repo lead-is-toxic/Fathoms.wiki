@@ -4,19 +4,19 @@
 
 Rituals can be performed by sacrificing fish using a <img src="assets/mangrove_chopping_block.png" align="absmiddle">Chopping Block and a Sacrifial Knife to convey traits to an Aberration Idol. Instructions for each ritual are found on **Sunken Scrawls**, items that are obtained by opening Messages in Bottles in specified biomes.
 
-Rituals may or may not be associated with a family, indicated by the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle">Solstice or <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle">Eclipse symbols at the top of the their associated Sunken Scrawls. To be performed, rituals that are associated with a family require at minimum, one occurrence of that family. Additionally, there must be no occurrences of the other family. Fish that have no families can be used in all rituals.
+Rituals may or may not be associated with a family, indicated by the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle">Solstice or <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle">Eclipse symbols at the top of their associated Sunken Scrawls. To be performed, rituals that are associated with a family require, at minimum, one occurrence of that family. There must be no occurrences of the other family. However, fish that have no family can be used in all rituals.
 
-Rituals require a specific combination or "recipe" of essences in order to be performed. The required essences are indicated by the symbols at the bottom of each rituals Sunken Scrawl. After conveying essences to the idol, a player must give the Aberration Idol a Tell-Tale Heart to confirm the ritual. Combinations of essences that do not correspond to any ritual are invalid rituals, they will provide Bad Luck I for 30 seconds to the player who activates them and return a Tell-Tale Heart. The fish sacrificed to the idol will **not** be returned.
+Rituals require a specific combination or "recipe" of essences in order to be performed. The required essences are indicated by the symbols at the bottom of each ritual's Sunken Scrawl. After conveying essences to the idol, a player must give the Aberration Idol a Tell-Tale Heart to confirm the ritual. Combinations of essences that do not correspond to any ritual are invalid rituals. They will provide Bad Luck I for 30 seconds to the player who activates them and return a Tell-Tale Heart. The fish sacrificed to the idol will **not** be returned.
 
-Using Aberrations in rituals will increase the power of their effects. The effect varies by ritual.
+Using Aberrations in a ritual will increase the power of its effects. The effect varies by ritual.
 
-The language that appears on Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided but these translations are not guaranteed to be correct.
+The language that appears on Sunken Scrawls is called Tombglyph. Community translations of the text on each scrawl are provided, but these translations are not guaranteed to be correct.
 
 ***
 
 ### Rite of Fortune
 
-This ritual requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences and no specific family.
+This ritual requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence and no specific family.
 
 Rite of Fortune gives the player who completed the Ritual the **Luck** effect for a variable duration and with varying magnitude.
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
@@ -37,7 +37,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"GARGANTUA"**
 
 ### Rain Dance
 
-This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family. It requires 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essences and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence.
+This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family and requires 2 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence and 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence.
 
 Rain Dance changes the weather to either **Rain** or **Thunder** for a variable amount of time.
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
@@ -59,7 +59,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"HARBINGER"**
 
 ### Charm of Butchery
 
-This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences with no specific family.
+This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence with no specific family.
 
 For each level of Charm of Butchery, chopping fish within 32 blocks of the aberration idol has an extra 50% chance to drop additional chopping loot from each fish. Level One has a 50% chance for extra loot, Level Two rolls a 50% chance for extra loot twice, etc. These rolls are independent from eachother. Tell-Tale Hearts are not included in the potential additional drops.
 
@@ -81,7 +81,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"WRINKLE"**
 
 ### Morph Steed
 
-This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family. It requires 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essences and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence. 
+This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family and requires 2 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence and 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence. 
 
 Morph Steed transforms the tamed horse nearest to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a variable length of time.
 
@@ -104,7 +104,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"COWARDICE"**
 
 ### Conjure Beasts
 
-This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family. It requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essences, 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
+This ritual is associated with the <img src="https://github.com/user-attachments/assets/fdd369b7-5543-426b-9140-7ca770d7f692" align="absmiddle"> Eclipse family and requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, 1 <img src="https://github.com/user-attachments/assets/268fe92b-c290-4095-b39f-b2854ea3bfcd" align="absmiddle"> Stamina essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
 Conjure Beasts spawns monsters in a large 64x64 area centered on the idol. The idol will select positions randomly and summon a monster at those points. At each position, there is a 30% chance for a **Zombie**, a 25% chance for a **Creeper**, a 20% chance for a **Skeleton**, a 20% chance for a **Spider**, and a 5% chance for an **Enderman**. 
 
@@ -132,9 +132,9 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read **"ERUPTION"**
 
 ### Divine Gift
 
-This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family. It requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essences, 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
+This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family and requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
-Divine Gift creates a variable number of **Bejeweled Magnets** upon completion of the ritual. They can be used as fishing bait in order to allow catching of various minerals (Iron Ingots, Diamonds, etc).
+Divine Gift creates a variable number of **Bejeweled Magnets**, which can be used as a fishing bait that allows reeling minerals.
 
 | Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
 | :--------: | :--------: |
