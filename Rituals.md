@@ -79,7 +79,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "HARBINGER".
 This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence and no specific family.
 
 
-Each level of Charm of Butchery provides 50% chance to drop an **additional chop loot** of fish chopped withing 32 blocks of the Aberration Idol. The chances to provide additional loot are independant. Charm of Butchery cannot provide additional <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Hearts.
+Each level of Charm of Butchery provides a 50% chance for fish chopped within 32 blocks of the Aberration Idol to drop additional loot. The chances to provide additional loot are independent from each other. Charm of Butchery cannot provide additional <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Hearts.
 
 | <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
 | :--------: | :--------: |
@@ -136,9 +136,9 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 
 Conjure Beasts **summons monsters** in a square area of 64×64 blocks centered on the Aberration Idol of the ritual. The idol will periodically select random positions and summon groups of 1 to 3 monsters at those points.
 
-Each spawned mobs have 30% chance to be a **Zombie**, 25% chance to be a **Creeper**, 20% chance to be a **Skeleton**, 20% chance to be a **Spider**, and 5% chance to be an **Enderman**. If the selected position is in water, a Drowned will be spawned instead of any other monster. If there is rain when the mobs spawn, Endermen will not be spawned and no monsters will spawn to replace them. Zombies, Skeletons, and Drowned will wear trimmed **Turtle Shells** that cannot drop.
+Each spawned mos has a 30% chance to be a **Zombie**, 25% chance to be a **Creeper**, 20% chance to be a **Skeleton**, 20% chance to be a **Spider**, and a 5% chance to be an **Enderman**. If the selected position is in water, a Drowned will be spawned instead of any other monster. If there is rain when the mobs spawn, Endermen will not spawn and no other monster will spawn to replace them. Zombies, Skeletons, and Drowned will wear trimmed **Turtle Shells** that cannot drop.
 
-The level of Conjure Beasts will determine the amount of mobs that are spawned, the higher the level is, the more mobs spawn.
+The level of Conjure Beasts will determine the amount of mobs that are spawned; the higher the level, the greater the number of mobs.
 
 
 | Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
@@ -168,7 +168,7 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "ERUPTION".
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family and requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
-Divine Gift creates a variable number of **Bejeweled Magnets**, which can be used as a fishing bait that allow reeling minerals.
+Divine Gift creates a variable number of **Bejeweled Magnets**, which can be used as a [fishing bait](https://github.com/leadasintheelement/Fathoms/wiki/Bait) that allows reeling minerals.
 
 | Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
 | :--------: | :--------: |
@@ -185,13 +185,7 @@ The Divine Gift Sunken Scrawl is the second of two found in the Rocky Waters.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "CONSERVATORY".
 
-
-
-
 ***
-
-
-
 
 ### Version History
 
@@ -209,12 +203,6 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "CONSERVATORY".
 - **Rite of Fortune** and **Charm of Butchery** are no longer associated with a family.
 - Invalid rituals now cause the Aberration Idol to return a Tell-Tale Heart.
 
-
-
-
 ***
-
-
-
 
 *Updated for Fathoms 1.1 - "World Tour".*
