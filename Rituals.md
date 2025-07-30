@@ -4,7 +4,7 @@ Rituals can be associated with a **family**, indicated by the <img src="assets/s
 
 Rituals require a specific combination of **essence** to be performed. The required essence are indicated by the symbols at the bottom of each ritual's <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawl. After conveying essence to an Aberration Idol, players may give the Aberration Idol a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart to finalise the ritual.
 
-Combinations of essence that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. The fish sacrificed to the Aberration Idol **will not be returned**.
+Combinations of essence that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. **The fish sacrificed to the Aberration Idol will not be returned**.
 
 Sacrificing <img src="assets/aberration.png" align="absmiddle"> Aberrations in a ritual will increase the power of its effects.
 
@@ -33,7 +33,7 @@ Rite of Fortune gives the player who completed the Ritual the **Luck** effect fo
 ![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
 
 
-The Sunken Scrawl of Rite of Fortune has the number 1/4 of **Ocean**.
+The Rite of Fortune Sunken Scrawl is the first of four found in Ocean biomes.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "GARGANTUA".
 
@@ -62,7 +62,7 @@ Rain Dance changes the weather to **Rain** or **Thunder** for a variable amount 
 
 
 
-The Sunken Scrawl of Rain Dance has the number 2/4 of **Ocean**.
+The Rain Dance Sunken Scrawl is the second of four found in Ocean biomes.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "HARBINGER".
 
@@ -90,7 +90,7 @@ Each level of Charm of Butchery provides 50% chance to drop an **additional chop
 ![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
 
 
-The Sunken Scrawl of Charm of Butchery has the number 3/4 of **Ocean**.
+The Charm of Butchery Sunken Scrawl is the third of four found in Ocean biomes.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "WRINKLE".
 
@@ -118,7 +118,7 @@ Morph Steed transforms the tamed horse nearest to the Aberration Idol within a d
 ![image](https://github.com/user-attachments/assets/2ccaa8de-afee-435e-a015-97b690a3bc2d) ![image](https://github.com/user-attachments/assets/7516b94d-e7d0-4714-b1a1-40b7f3dfb4ee)
 
 
-The Sunken Scrawl of Morph Steed has the number 4/4 of **Ocean**.
+The Morph Steed Sunken Scrawl is the fourth of four found in Ocean biomes.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "COWARDICE".
 
@@ -152,7 +152,7 @@ The level of Conjure Beasts will determine the amount of mobs that are spawned, 
 ![image](https://github.com/user-attachments/assets/159cb5fc-b93a-4179-8059-a2713000bdf9) ![image](https://github.com/user-attachments/assets/a2e18ca0-b14a-433d-9891-6cd79a272027)
 
 
-The Sunken Scrawl of Conjure Beasts has the number 1/2 of **Rocky Waters**.
+The Conjure Beasts Sunken Scrawl is the first of two found in the Rocky Waters.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "ERUPTION".
 
@@ -181,7 +181,7 @@ Divine Gift creates a variable number of **Bejeweled Magnets**, which can be use
 ![image](https://github.com/user-attachments/assets/75214571-235e-43eb-a1fa-1ed1dbe1c26e) ![image](https://github.com/user-attachments/assets/0f86a379-9ae6-4e78-b7e8-a76b59493f10)
 
 
-The Sunken Scrawl of Divine Gift has the number 2/2 of **Rocky Waters**.
+The Divine Gift Sunken Scrawl is the second of two found in the Rocky Waters.
 
 The Tombglyph on this ritual's Sunken Scrawl appears to read "CONSERVATORY".
 
