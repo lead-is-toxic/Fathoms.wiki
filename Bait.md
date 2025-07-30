@@ -24,7 +24,7 @@ They can be caught in batches of 2-3 in Ocean biomes.
 
 Minnows have a 50% chance to be consumed when cast. They raise the chance of catching regular fish by 1 and allow nighttime exclusive fish to be caught at day. They can also be eaten for 2 hunger and 4 saturation.
 
-They can be caught in batches of 2-4 in River biomes. They cannot be chopped and have no essences.
+They can be caught in batches of 2-4 in River biomes at nighttime. They cannot be chopped and have no essences.
 
 ***
 
@@ -32,7 +32,7 @@ They can be caught in batches of 2-4 in River biomes. They cannot be chopped and
 
 Spider Minnows have a 35% chance to be consumed when cast. They raise the chance of catching aberrated fish by 0.5 and allow nighttime exclusive fish to be caught at day. They can also be eaten for 1 hunger, 1 saturation, and a 5 second Poison V effect.
 
-They can be caught in batches of 2-3 in River biomes. They cannot be chopped and have no essences.
+They can be caught in batches of 2-3 in River biomes at nighttime. They cannot be chopped and have no essences.
 
 ***
 
