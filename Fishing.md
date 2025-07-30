@@ -81,15 +81,14 @@ The Family of fish that is catchable is determined by the moon phase.
 ***
 
 Fish can have an **Essence**. There are currently 6 different Essences:
-- <img src="assets/felicity.png" align="absmiddle"> Felicity, which is associated to symbols of good luck
-- <img src="assets/mass.png" align="absmiddle"> Mass, which is associated to largeness and high nutritional values
-- <img src="assets/cunning.png" align="absmiddle"> Cunning, which is associated to the employment of irregular survival tactics
-- <img src="assets/stamina.png" align="absmiddle"> Stamina, which is associated to strength
-- <img src="assets/vibrance.png" align="absmiddle"> Vibrance, which is associated to colorfulness
-- <img src="assets/abyssal.png" align="absmiddle"> Abyssal, which is associated to extreme and unlikely locations.
+- <img src="assets/felicity.png" align="absmiddle"> Felicity, which is associated with good luck
+- <img src="assets/mass.png" align="absmiddle"> Mass, which is associated with largeness and high nutritional value
+- <img src="assets/cunning.png" align="absmiddle"> Cunning, which is associated with irregular survival tactics
+- <img src="assets/stamina.png" align="absmiddle"> Stamina, which is associated with strength
+- <img src="assets/vibrance.png" align="absmiddle"> Vibrance, which is associated with colorfulness
+- <img src="assets/abyssal.png" align="absmiddle"> Abyssal, which is associated with extreme and unlikely locations
 
 Essences have uses to perform [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals), and can affect the drops of chopping fish.
-
 
 ***
 
