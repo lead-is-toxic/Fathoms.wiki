@@ -64,7 +64,7 @@ Chopping Anglerfish and Tanglerfish on a chopping block will drop 1 and 2 Anglur
 
 Bejewled Magnets have a 10% chance to be consumed when cast. They allow the player to catch minerals. Minerals are in a seperate lootpool than fish and are not guaranteed to be caught every time.
 
-Performing the ritual [Divine Gift](https://github.com/leadasintheelement/Fathoms/wiki/Rituals) with an Aberration Idol will create 1-5 Bejeweled Magnets.
+Performing the ritual [Divine Gift](https://github.com/leadasintheelement/Fathoms/wiki/Rituals#divine-gift) with an Aberration Idol will create 1-5 Bejeweled Magnets.
 
 ***
 
