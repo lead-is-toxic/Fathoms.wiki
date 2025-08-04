@@ -8,7 +8,7 @@ Combinations of essence that do not correspond to any ritual are **invalid ritua
 
 Sacrificing <img src="assets/aberration.png" align="absmiddle"> Aberrations in a ritual will increase the power of its effects.
 
-The texts that appear on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls are written in english in Tombglyph alphabet. Community translations of the text on each Sunken Scrawl are provided in this page, however these translations are not guaranteed to be correct.
+The text that appears on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls is written in Tombglyph, character that replace the english alphabet. Community translations of the text are provided.
 
 
 
@@ -24,18 +24,18 @@ This ritual requires 2 <img src="https://github.com/user-attachments/assets/f305
 
 Rite of Fortune gives the player who completed the Ritual the **Luck** effect for a variable duration and with varying magnitude.
 
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
-| None | **Luck I** for 5 Minutes |
-| One | **Luck II** for 7 Minutes 30 Seconds |
-| Two | **Luck III** for 10 Minutes |
+| None | **Luck I** for 7.5 Minutes |
+| One | **Luck I** for 10 Minutes |
+| Two | **Luck II** for 10 Minutes |
 
 ![image](https://github.com/user-attachments/assets/b29e5316-d7c3-4a8f-a68d-afaf3e4dc931) ![image](https://github.com/user-attachments/assets/54afe8b0-6115-4c84-8d81-750d4a33cc64)
 
 
-The Rite of Fortune Sunken Scrawl is the first of four found in Ocean biomes.
+The Rite of Fortune Sunken Scrawl is found in Ocean biomes.
 
-The Tombglyph on this ritual's Sunken Scrawl appears to read "GARGANTUA".
+The Tombglyph on this ritual's Sunken Scrawl reads "GARGANTUA".
 
 
 
@@ -51,20 +51,22 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 
 Rain Dance changes the weather to **Rain** or **Thunder** for a variable amount of time.
 
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
 | None | **Rain** for 5 Minutes |
 | One | **Rain** for 10 Minutes |
 | Two | **Rain** for 15 Minutes |
 | Three | **Thunder** for 10 Minutes |
 
+(The table above is accurate to version 1.1, needs to be updated for 1.2)
+
 ![image](https://github.com/user-attachments/assets/f1db32dd-2569-4a9a-8c3c-22e6d700ddb4) ![image](https://github.com/user-attachments/assets/851962c3-910f-44b8-919e-0ae17137a9ad)
 
 
 
-The Rain Dance Sunken Scrawl is the second of four found in Ocean biomes.
+The Rain Dance Sunken Scrawl is found in Ocean biomes.
 
-The Tombglyph on this ritual's Sunken Scrawl appears to read "HARBINGER".
+The Tombglyph on this ritual's Sunken Scrawl reads "HARBINGER".
 
 
 
@@ -81,18 +83,19 @@ This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a3
 
 Each level of Charm of Butchery provides a 50% chance for fish chopped within 32 blocks of the Aberration Idol to drop additional loot. The chances to provide additional loot are independent from each other. Charm of Butchery cannot provide additional <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Hearts.
 
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
 | None | **Level One** for 10 minutes |
 | One | **Level Two** for 15 minutes |
 | Two | **Level Three** for 20 minutes |
 
-![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) ![image](https://github.com/user-attachments/assets/12750205-f65e-4d57-a222-1fddcb635594)
+![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) <img src="https://github.com/user-attachments/assets/9d8eb54e-98b7-4860-a4b2-84cdaa261891" />
 
 
-The Charm of Butchery Sunken Scrawl is the third of four found in Ocean biomes.
 
-The Tombglyph on this ritual's Sunken Scrawl appears to read "WRINKLE".
+The Charm of Butchery Sunken Scrawl is found in Ocean biomes.
+
+The Tombglyph on this ritual's Sunken Scrawl reads "SACRIFICE".
 
 
 
@@ -108,7 +111,7 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 
 Morph Steed transforms the tamed horse nearest to the Aberration Idol within a distance of 16 blocks into a **Kelpie** for a variable length of time.
 
-| <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> Abberation Count | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
 | None | **Transformation** for 15 Minutes |
 | One | **Transformation** for 30 Minutes |
@@ -118,9 +121,9 @@ Morph Steed transforms the tamed horse nearest to the Aberration Idol within a d
 ![image](https://github.com/user-attachments/assets/2ccaa8de-afee-435e-a015-97b690a3bc2d) ![image](https://github.com/user-attachments/assets/7516b94d-e7d0-4714-b1a1-40b7f3dfb4ee)
 
 
-The Morph Steed Sunken Scrawl is the fourth of four found in Ocean biomes.
+The Morph Steed Sunken Scrawl is found in Ocean biomes.
 
-The Tombglyph on this ritual's Sunken Scrawl appears to read "COWARDICE".
+The Tombglyph on this ritual's Sunken Scrawl reads "COWARDICE".
 
 
 
@@ -141,20 +144,20 @@ Each spawned mos has a 30% chance to be a **Zombie**, 25% chance to be a **Creep
 The level of Conjure Beasts will determine the amount of mobs that are spawned; the higher the level, the greater the number of mobs.
 
 
-| Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
 | None | **Level One** for 10 Minutes |
-| One | **Level Two** for 12 Minutes 30 Seconds |
+| One | **Level Two** for 12.5 Minutes |
 | Two | **Level Three** for 15 Minutes |
-| Three | **Level Four** for 17 Minutes 30 Seconds |
+| Three | **Level Four** for 17.5 Minutes |
 | Four | **Level Five** for 20 Minutes |
 
 ![image](https://github.com/user-attachments/assets/159cb5fc-b93a-4179-8059-a2713000bdf9) ![image](https://github.com/user-attachments/assets/a2e18ca0-b14a-433d-9891-6cd79a272027)
 
 
-The Conjure Beasts Sunken Scrawl is the first of two found in the Rocky Waters.
+The Conjure Beasts Sunken Scrawl is found in the Rocky Waters.
 
-The Tombglyph on this ritual's Sunken Scrawl appears to read "ERUPTION".
+The Tombglyph on this ritual's Sunken Scrawl reads "ERUPTION".
 
 
 
@@ -168,9 +171,10 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "ERUPTION".
 
 This ritual is associated with the <img src="https://github.com/user-attachments/assets/44a5d85f-c17e-4584-b9a8-adb012a7706c" align="absmiddle"> Solstice family and requires 2 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, and 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence.
 
-Divine Gift creates a variable number of **Bejeweled Magnets**, which can be used as a [fishing bait](https://github.com/leadasintheelement/Fathoms/wiki/Bait) that allows reeling minerals.
+Divine Gift creates a variable number of <img src="https://github.com/user-attachments/assets/87f99cab-59f8-4467-a064-9606a1d0ff58" align="absmiddle">
+ **Bejeweled Magnets**, which can be used as a [fishing bait](https://github.com/leadasintheelement/Fathoms/wiki/Bait) that allows reeling minerals.
 
-| Abberation Count <img src="https://github.com/user-attachments/assets/ea4fd13d-26e7-49e9-b1e3-1289a28574ff" align="absmiddle"> | Effect |
+| <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
 | None | One **Bejeweled Magnet** |
 | One | Two **Bejeweled Magnets** |
@@ -180,12 +184,38 @@ Divine Gift creates a variable number of **Bejeweled Magnets**, which can be use
 
 ![image](https://github.com/user-attachments/assets/75214571-235e-43eb-a1fa-1ed1dbe1c26e) ![image](https://github.com/user-attachments/assets/0f86a379-9ae6-4e78-b7e8-a76b59493f10)
 
+The Divine Gift Sunken Scrawl is found in the Rocky Waters.
 
-The Divine Gift Sunken Scrawl is the second of two found in the Rocky Waters.
-
-The Tombglyph on this ritual's Sunken Scrawl appears to read "CONSERVATORY".
+The Tombglyph on this ritual's Sunken Scrawl reads "CONSERVATORY".
 
 ***
+
+### Heart of Oil
+
+The ritual requires 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence, and 1 <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence and no specific family.
+
+This ritual is very unique in that it can only be performed when the player has caught every fish (including aberrations), can only be performed one time per player, and is irreversible. Using aberrations in the ritual has no effect on its power. Performing the ritual after the first time will show a failure message and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+
+Performing Heart of Oil wil give the following permanent effects:
+- +0.2 aberration catch chance
+- No negative effects when eating Aberrated Raw Fish
+- 30 seconds of absorption after eating Aberrated Grilled Fish
+
+### **Before catching all fish:**
+
+<img src="https://github.com/user-attachments/assets/edec8ea6-3875-448f-965d-857773789d23" />
+
+
+### **After catching all fish:**
+
+<img src="https://github.com/user-attachments/assets/ee11c328-b969-4895-80a8-222b6030d458" />
+
+The instructions for Heart of Oil are found on the final page of the **Gastronomicon**.
+
+The Tombglyph on this page reads "WRINKLE".
+
+***
+
 
 ### Version History
 
@@ -203,6 +233,12 @@ The Tombglyph on this ritual's Sunken Scrawl appears to read "CONSERVATORY".
 - **Rite of Fortune** and **Charm of Butchery** are no longer associated with a family.
 - Invalid rituals now cause the Aberration Idol to return a Tell-Tale Heart.
 
+**1.2** - "Dredge Deeper"
+- Added the **Heart of Oil** ritual.
+- Adjusted the magnitude and duration of the Luck effect given by **Rite of Fortune**.
+- Adjusted the durations of the weather caused by **Rain Dance**. (Not implemented on this page)
+- Changed the Tombglyph Text on the **Charm of Butchery** ritual.
+
 ***
 
-*Updated for Fathoms 1.1 - "World Tour".*
+*Updated for Fathoms 1.2 - "Dredge Deeper"*
