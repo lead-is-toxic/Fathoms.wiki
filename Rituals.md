@@ -2,15 +2,13 @@ Rituals can be performed by sacrificing fish using a <img src="assets/mangrove_c
 
 Rituals can be associated with a **family**, indicated by the <img src="assets/solstice.png" align="absmiddle"> Solstice or <img src="assets/eclipse.png" align="absmiddle"> Eclipse symbols at the top of their associated <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls. To be performed, rituals that are associated with a family require at minimum one occurrence of their family. There must be no occurrences of the other family. Fish that have no family can be used in all rituals as they convey no families.
 
-Rituals require a specific combination of **essence** to be performed. The required essence are indicated by the symbols at the bottom of each ritual's <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawl. After conveying essence to an Aberration Idol, players may give the Aberration Idol a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart to finalise the ritual.
+Rituals require a specific combination of **essence** to be performed. The required essence are indicated by the symbols at the bottom of each ritual's <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawl. After conveying essence to an Aberration Idol, players may give the Aberration Idol a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart to finalize the ritual.
 
 Combinations of essence that do not correspond to any ritual are **invalid rituals**, which will provide Bad Luck I for 30 seconds to the player who activates them and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart. **The fish sacrificed to the Aberration Idol will not be returned**.
 
-Sacrificing <img src="assets/aberration.png" align="absmiddle"> Aberrations in a ritual will increase the power of its effects.
+Sacrificing <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberrations in a ritual will increase the power of its effects.
 
-The text that appears on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls is written in Tombglyph, character that replace the english alphabet. Community translations of the text are provided.
-
-
+The text that appears on <img src="assets/sunken_scrawl.png" align="absmiddle"> Sunken Scrawls is written in Tombglyph, characters that replace the english alphabet. Community translations of the text are provided.
 
 
 ***
