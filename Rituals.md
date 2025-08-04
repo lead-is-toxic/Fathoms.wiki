@@ -199,12 +199,12 @@ Performing Heart of Oil wil give the following permanent effects:
 - No negative effects when eating Aberrated Raw Fish
 - 30 seconds of absorption after eating Aberrated Grilled Fish
 
-### **Before catching all fish:**
+**Before catching all fish:**
 
 <img src="https://github.com/user-attachments/assets/edec8ea6-3875-448f-965d-857773789d23" />
 
 
-### **After catching all fish:**
+**After catching all fish:**
 
 <img src="https://github.com/user-attachments/assets/ee11c328-b969-4895-80a8-222b6030d458" />
 
