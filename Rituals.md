@@ -190,7 +190,7 @@ The Tombglyph on this ritual's Sunken Scrawl reads "CONSERVATORY".
 
 ### Heart of Oil
 
-The ritual requires 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence, and 1 <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence and no specific family.
+This ritual requires 1 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence, 1 <img src="https://github.com/user-attachments/assets/f3051fa3-501d-4c9a-8232-d86bd87fbba0" align="absmiddle"> Felicity essence, 1 <img src="https://github.com/user-attachments/assets/809938e5-f341-4cb9-83d6-97715a359103" align="absmiddle"> Cunning essence, and 1 <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence and no specific family.
 
 This ritual is very unique in that it can only be performed when the player has caught every fish (including aberrations), can only be performed one time per player, and is irreversible. Using aberrations in the ritual has no effect on its power. Performing the ritual after the first time will show a failure message and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
 
