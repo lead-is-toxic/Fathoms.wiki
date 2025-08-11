@@ -85,6 +85,9 @@ Fish can have an **Essence**. There are currently 6 different Essences:
 - <img src="assets/mass.png" align="absmiddle"> Mass, which is associated with largeness and high nutritional value
 - <img src="assets/cunning.png" align="absmiddle"> Cunning, which is associated with irregular survival tactics
 - <img src="assets/stamina.png" align="absmiddle"> Stamina, which is associated with strength
+- <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique, which is associated with strangeness and obscurity
+
+There are two unused Essences:
 - <img src="assets/vibrance.png" align="absmiddle"> Vibrance, which is associated with colorfulness
 - <img src="assets/abyssal.png" align="absmiddle"> Abyssal, which is associated with extreme and unlikely locations
 
@@ -109,7 +112,9 @@ The generic chop loot separately have 2% chance to drop 1 <img src="assets/sunke
 </details><br>
 
 Fish with the <img src="assets/mass.png" align="absmiddle"> Mass essence have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe.<br>
-Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double chances to drop items in the generic chop loot, and so have 10% chance to drop content of the first pool and 4% chance to drop a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
+Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double the chance to drop generic chopping loot (10% chance for the content of the first pool and a 4% chance for <img src="assets/sunken_key.png" align="absmiddle"> Sunken Keys).<br>
+Fish with the <img src="assets/stamina.png" align="absmiddle"> Stamina essence have a 50% chance to drop Bone Meal.<br>
+Fish with the <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence have a 50% chance to drop an Abnormal Ink Sac.
 
 ***
 
