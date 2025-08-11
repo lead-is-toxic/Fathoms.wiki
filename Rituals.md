@@ -54,9 +54,7 @@ Rain Dance changes the weather to **Rain** or **Thunder** for a variable amount 
 | None | **Rain** for 5 Minutes |
 | One | **Rain** for 10 Minutes |
 | Two | **Rain** for 15 Minutes |
-| Three | **Thunder** for 10 Minutes |
-
-(The table above is accurate to version 1.1, needs to be updated for 1.2)
+| Three | **Thunder** for 15 Minutes |
 
 ![image](https://github.com/user-attachments/assets/f1db32dd-2569-4a9a-8c3c-22e6d700ddb4) ![image](https://github.com/user-attachments/assets/851962c3-910f-44b8-919e-0ae17137a9ad)
 
@@ -79,13 +77,13 @@ The Tombglyph on this ritual's Sunken Scrawl reads "HARBINGER".
 This ritual requires 2 <img src="https://github.com/user-attachments/assets/58a393cf-90b2-40aa-8132-6c425466676a" align="absmiddle"> Mass essence and no specific family.
 
 
-Each level of Charm of Butchery provides a 50% chance for fish chopped within 32 blocks of the Aberration Idol to drop additional loot. The chances to provide additional loot are independent from each other. Charm of Butchery cannot provide additional <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Hearts.
+Charm of Butchery provides a chance for fish chopped within 32 blocks of the Aberration Idol to drop additional loot. This cannot provide additional <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Hearts.
 
 | <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Aberration Count | Effect |
 | :--------: | :--------: |
-| None | **Level One** for 10 minutes |
-| One | **Level Two** for 15 minutes |
-| Two | **Level Three** for 20 minutes |
+| None | 20% Chance for 10 minutes |
+| One | 50% Chance for 15 minutes |
+| Two | 80% Chance for 20 minutes |
 
 ![image](https://github.com/user-attachments/assets/ca1c107b-aa04-4a6f-b519-ba62b3b491bf) <img src="https://github.com/user-attachments/assets/9d8eb54e-98b7-4860-a4b2-84cdaa261891" />
 
@@ -234,7 +232,8 @@ The Tombglyph on this page reads "WRINKLE".
 **1.2** - "Dredge Deeper"
 - Added the **Heart of Oil** ritual.
 - Adjusted the magnitude and duration of the Luck effect given by **Rite of Fortune**.
-- Adjusted the durations of the weather caused by **Rain Dance**. (Not implemented on this page)
+- Adjusted the duration of the Thunder weather caused by **Rain Dance**.
+- Reworked Charm of Butchery.
 - Changed the Tombglyph Text on the **Charm of Butchery** ritual.
 
 ***
