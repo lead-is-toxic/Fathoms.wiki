@@ -192,7 +192,7 @@ This ritual requires 1 <img src="https://github.com/user-attachments/assets/58a3
 
 This ritual is very unique in that it can only be performed when the player has caught every fish (including aberrations), can only be performed one time per player, and is irreversible. Using aberrations in the ritual has no effect on its power. Performing the ritual after the first time will show a failure message and return a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
 
-Performing Heart of Oil wil give the following permanent effects:
+Performing Heart of Oil will give the following permanent effects:
 - +0.2 aberration catch chance
 - No negative effects when eating Aberrated Raw Fish
 - 30 seconds of absorption after eating Aberrated Grilled Fish
