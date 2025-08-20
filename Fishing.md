@@ -1,6 +1,6 @@
-<!--Images of models have been made by opening the model in Blockbench, selecting the "Isometric Left (2:1)" angle, and unzooming the camera until what is displayed fit the required size, which is the biggest possible image of 64 or less pixels in height for the images of models in the secitons of fish, and 32 or less pixels of height in the image of Mangrove Chopping Block.
+<!--Images of models have been made by opening the model in Blockbench, selecting the "Isometric Left (2:1)" angle, and unzooming the camera until what is displayed is 64 (or less) pixels tall, 32 or less pixels for the Mangrove Chopping Block.
 
-Images of texture have been made by upscaling the texture to be of 32 by 32 pixels for items in line and 64 by 64 pixels for fish textures in the section of each fish and selecting a zone in the texture that includes all non empty pixels.-->
+Images of texture have been made by upscaling the texture to be 32x32 pixels for inline items and 64x64 pixels for fish textures in the section of each fish.-->
 
 Fathoms contains a collection of fish that can be caught in different conditions, and have different properties.<br>
 Most fish species have an **Aberration**, a distorted variation that is generally rarer than the ordinary fish, and that have particular properties.<br>
@@ -116,22 +116,16 @@ Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence
 Fish with the <img src="assets/stamina.png" align="absmiddle"> Stamina essence have a 50% chance to drop Bone Meal.<br>
 Fish with the <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence have a 50% chance to drop an Abnormal Ink Sac.
 
-***
-
-Vanilla fish and their Aberrations have no Families, no Essences, and cannot be chopped, they are edible.
-
 **********
 
 <span style="font-size:25">List of Fish:</span>
 
+### Cod <img src="https://github.com/user-attachments/assets/5cc298a9-e9c4-4620-bee0-3c19c74b2616" align="absmiddle"> <img src="https://github.com/user-attachments/assets/20e860e8-13f1-4c45-9245-a3cbdae69e3c" align="absmiddle">
 
-
-### Cod <img src="assets/cod_texture.png" align="absmiddle">
-The Cod is a global [vanilla](https://minecraft.wiki/w/Raw_Cod) fish.
+Cod are a global fish with the <img src="assets/mass.png" align="absmiddle">Mass essence. They can be chopped for <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish, <img src="assets/roe.png" align="absmiddle">Roe, and generic chopping loot.
 
 <details>
-<summary>Cod are generally catchable in oceans, and have a Weight of 30.</summary>
-Cod are catchable in the following biomes:
+<summary>Catchable Biomes</summary>
 
 - Deep Frozen Ocean
 - Deep Cold Ocean
@@ -149,14 +143,11 @@ Cod are catchable in the following biomes:
 
 </details><br>
 
-Cod have no essences and are non-choppable.
+#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Wispy Cod <img src="https://github.com/user-attachments/assets/53201790-4567-4c82-82a1-2604fc6c1fd0" align="absmiddle"> <img src="https://github.com/user-attachments/assets/02563713-4edc-4325-92cf-fd9f8d051f98" align="absmiddle">
 
-Cod can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
-
-#### <img src="assets/aberration.png" align="absmiddle"> Wispy Cod <img src="assets/wispy_cod_texture.png" align="absmiddle">
-The Wispy Cod is the Aberration of the Cod, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
-
-Wispy Cod have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Slowness for 5 seconds.
+Wispy Cod are the aberration form of Cod with an <span style="color: #FFFF55;">Uncommon</span> rarity. Wispy Cod can be chopped for 
+<img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
+Raw Aberrated Fish, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
 
 *****
 
@@ -935,19 +926,6 @@ Pupfish were added to Fathoms in version 1.0 - "Dredge the Depths".
 
 *****
 
-### Tripodfish <img src="assets/tripodfish_texture.png" align="absmiddle"> <img src="assets/tripodfish_model.png" align="absmiddle">
-The Tripodfish is a global fish that has the <img src="assets/Abyssal.png" align="absmiddle"> Abyssal essence, its rarity is <span style="color: #55FFFF;">Rare</span>.
-
-Tripodfish are catchable in the biome Deep Dark, and have a Weight of 30.
-
-When chopped, Pupfish drop 1 generic chop loot, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 5 experience points.
-
-Tripodfish have no Aberration.
-
-Tripodfish were added to Fathoms in version 1.1 - "World Tour".
-
-*****
-
 ### Swordfish <img src="assets/swordfish_texture.png" align="absmiddle">
 The Swordfish is a global fish that originates from the datapack *[The Creeper's Code](https://thecreeperscode.com)* and have compatibility features in Fathoms.
 
@@ -984,5 +962,21 @@ Bronzejaw Swordfish items are resistant to damages of fire, explosion, lightning
 <img src="assets/fish_list_image_3.png" align="absmiddle">
 
 **********
+
+Removed Fish:
+
+### Tripodfish <img src="assets/tripodfish_texture.png" align="absmiddle"> <img src="assets/tripodfish_model.png" align="absmiddle">
+The Tripodfish is a global fish that has the <img src="assets/Abyssal.png" align="absmiddle"> Abyssal essence, its rarity is <span style="color: #55FFFF;">Rare</span>.
+
+Tripodfish are catchable in the Deep Dark with a Weight of 30.
+
+When chopped, Tripodfish drop 1 generic chopping loot, 1 <img src="assets/fish_fillet.png" align="absmiddle"> Fish Fillet, and 5 experience points.
+
+Tripodfish have no Aberration.
+
+Tripodfish were added Version 1.1 - "World Tour", and removed in Version 1.2 - "Dredge Deeper". When updating a world to 1.2 from an earlier version, Tripodfish will be converted into Sculk Veins.
+
+
+***
 
 *Updated for Fathoms 1.1 - "World Tour".*
