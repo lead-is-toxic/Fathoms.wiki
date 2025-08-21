@@ -131,7 +131,7 @@ All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish
 
 ### Fish List
 
-### Cod <img src="https://github.com/user-attachments/assets/5cc298a9-e9c4-4620-bee0-3c19c74b2616" align="absmiddle"> <img src="https://github.com/user-attachments/assets/20e860e8-13f1-4c45-9245-a3cbdae69e3c" align="absmiddle">
+### Cod <img src="https://github.com/user-attachments/assets/5cc298a9-e9c4-4620-bee0-3c19c74b2616" align="absmiddle"> <img src="https://github.com/user-attachments/assets/c3f54375-e4ee-4f08-98af-8f2a37ac48e7" align="absmiddle">
 
 Cod are a global fish with the <img src="assets/mass.png" align="absmiddle">Mass essence. They can be chopped for <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish, <img src="assets/roe.png" align="absmiddle">Roe, and generic chopping loot.
 
@@ -154,7 +154,7 @@ Cod are a global fish with the <img src="assets/mass.png" align="absmiddle">Mass
 
 </details><br>
 
-#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Wispy Cod <img src="https://github.com/user-attachments/assets/53201790-4567-4c82-82a1-2604fc6c1fd0" align="absmiddle"> <img src="https://github.com/user-attachments/assets/02563713-4edc-4325-92cf-fd9f8d051f98" align="absmiddle">
+#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Wispy Cod <img src="https://github.com/user-attachments/assets/53201790-4567-4c82-82a1-2604fc6c1fd0" align="absmiddle"> <img src="https://github.com/user-attachments/assets/3af81d05-8225-4c7c-9f5e-a1af96c07a43" align="absmiddle">
 
 Wispy Cod are the aberration form of Cod. They can be chopped for 
 <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
@@ -164,12 +164,12 @@ Cod and Wispy Cod were present in Version 1.0 - "Dredge the Depths", but weren't
 
 *****
 
-### Salmon <img src="assets/salmon_texture.png" align="absmiddle">
-The Salmon is a global [vanilla](https://minecraft.wiki/w/Raw_Salmon) fish.
+### Salmon <img src="https://github.com/user-attachments/assets/422ed545-139e-4bfc-afce-54233762e46f" align="absmiddle"> <img src="https://github.com/user-attachments/assets/c35e37ab-1136-4d60-9b60-6b8daa206f67" align="absmiddle">
+
+Salmon are a global fish with the <img src="assets/stamina.png" align="absmiddle">Stamina essence. They can be chopped for <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish, Bone Meal, and generic chopping loot.
 
 <details>
-<summary>Salmon are generally catchable in rivers, cold oceans, and swamps, and have a Weight of 30.</summary>
-Salmon are catchable in the following biomes:
+<summary>Catchable Biomes</summary>
 
 - River
 - Frozen River
@@ -182,10 +182,13 @@ Salmon are catchable in the following biomes:
 
 </details><br>
 
-#### <img src="assets/aberration.png" align="absmiddle"> Torn Salmon <img src="assets/torn_salmon_texture.png" align="absmiddle">
-The Torn Salmon is the Aberration of the Salmon, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
+#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Torn Salmon <img src="https://github.com/user-attachments/assets/4feac797-522c-461a-9864-2d5be158ab92" align="absmiddle"> <img src="https://github.com/user-attachments/assets/e3750776-821e-42f9-a3b4-7a6bb0ad4e70" align="absmiddle">
 
-Torn Salmon have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Instant Damage.
+Torn Salmon are the aberration form of Salmon. They can be chopped for 
+<img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
+Raw Aberrated Fish, Bone Meal, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+
+Salmon and Torn Salmon were present in Version 1.0 - "Dredge the Depths", but weren't fully integrated until Version 1.2 - "Dredge Deeper"
 
 *****
 
@@ -968,11 +971,12 @@ Bronzejaw Swordfish items are resistant to damages of fire, explosion, lightning
 
 *******
 
-<img src="assets/fish_list_image_3.png" align="absmiddle">
+## Fish Guide
+Prepared by Lordphiphi
 
-**********
+<img src="https://github.com/user-attachments/assets/a7253aa3-5819-47b6-a0ed-c7e9b76f2a36" align="absmiddle">
 
-Removed Fish:
+## Removed Fish:
 
 ### Tripodfish <img src="assets/tripodfish_texture.png" align="absmiddle"> <img src="assets/tripodfish_model.png" align="absmiddle">
 The Tripodfish is a global fish that has the <img src="assets/Abyssal.png" align="absmiddle"> Abyssal essence, its rarity is <span style="color: #55FFFF;">Rare</span>.
@@ -988,4 +992,4 @@ Tripodfish were added Version 1.1 - "World Tour", and removed in Version 1.2 - "
 
 ***
 
-*Updated for Fathoms 1.1 - "World Tour".*
+*Currently updating for Fathoms 1.2 - "Dredge Deeper"*
