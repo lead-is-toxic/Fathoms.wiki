@@ -125,7 +125,7 @@ There is an additional 2% chance for each fish to drop a <img src="assets/sunken
 
 ### Other
 
-All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">[Chum](<img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle">), tame Cats, and can be cooked and eaten.
+All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">[Chum](https://github.com/leadasintheelement/Fathoms/wiki/Bait#chum-), tame Cats, and can be cooked and eaten.
 
 ***
 
@@ -985,6 +985,65 @@ Tripodfish have no Aberration.
 
 Tripodfish were added Version 1.1 - "World Tour", and removed in Version 1.2 - "Dredge Deeper". When updating a world to 1.2 from an earlier version, Tripodfish will be converted into Sculk Veins.
 
+***
+
+
+### Version History
+
+**1.0** - "Dredge the Depths"
+
+- Added the following rituals:
+- Added 35 Fish:
+    - **Wispy Cod**
+    - **Torn Salmon**
+    - **Shimmerspine Pufferfish**
+    - **Jesterfish**
+    - **Carp & Man-Faced Carp**
+    - **Bass & Bottomless Bass**
+    - **Catfish & Obsidian Catfish**
+    - **Bream & Gleaming Bream**
+    - **Trout & Mouthful Trout**
+    - **Walleye & Lobotom-eye**
+    - **Perch & Feathered Perch**
+    - **Pike & Gnashing Pike**
+    - **Red Snapper & Eyeballer Jones**
+    - **Tuna & Sporing Tuna**
+    - **Angelfish & Ichthys**
+    - **Shrimp & Ghost Shrimp**
+    - **Anglerfish & Tanglerfish**
+    - **Eel & Volt Eel**
+    - **Koi & Decomposing Koi**
+    - **Pupfish**
+
+**1.1** - "World Tour"
+- Added 22 Fish:
+    - **Minnow & Spider Minnow**
+    - **Halibut & Crystal Halibut**
+    - **Tilapia & Radiant Tilapia**
+    - **Char & Charred Char**
+    - **Gar & Scarred Gar**
+    - **Flounder & Floundry**
+    - **Arapima & Flayed Arapima**
+    - **Lobster, Unsightly Mass, & Blue Lobster**
+    - **Nautilurk**
+    - **Carcinomalocaris**
+    - **Amberjack & Entombed Amberjack**
+    - **Tripodfish**
+
+**1.2** - "Dredge Deeper"
+- Removed Tripodfish
+- Vanilla Fish have been replaced with custom items, meaning they can now be chopped and used in rituals. Every other fish now uses Cod, Salmon, and other base items so they can be used for crafting Chum and taming Cats.
+- Added the Mystique Essence
+- Added 10 Fish:
+    - **Grouper & Consumed Grouper**
+    - **Haddock & Anguished Haddock**
+    - **Wreckfish & Moby Wreck**
+    - **Gildgill**
+    - **Coelacanth & Bedazzling Coelacanth**
+    - **Caesarmaw**
+- Added 4 Fish in 1.2.2:
+    - **Corrupt Carp & Crazed Carp**
+    - **Blind Bass & Benthic Bass**
 
 ***
 
