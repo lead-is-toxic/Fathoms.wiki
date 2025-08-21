@@ -125,7 +125,7 @@ There is an additional 2% chance for each fish to drop a <img src="assets/sunken
 
 ### Other
 
-All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">Chum, tame Cats, and can be cooked and eaten.
+All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">[Chum](<img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle">), tame Cats, and can be cooked and eaten.
 
 ***
 
@@ -196,10 +196,6 @@ Salmon and Torn Salmon were present in Version 1.0 - "Dredge the Depths", but we
 The Tropical Fish is a global [vanilla](https://minecraft.wiki/w/Tropical_Fish_(item)) fish.
 
 Tropical Fish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Mangrove Swamp, and Lush Caves. Tropical Fish have a Weight of 2.
-
-Tropical Fish have no essences and are non choppable.
-
-Tropical Fish can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Jesterfish <img src="assets/jesterfish_texture.png" align="absmiddle">
 The Jesterfish is the Aberration of the Tropical Fish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
