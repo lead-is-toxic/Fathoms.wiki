@@ -116,7 +116,7 @@ There is a 5% chance for any of the following to drop:
 There is an additional 2% chance for each fish to drop a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
 </details><br>
 
-<img src="assets/mass.png" align="absmiddle"> Mass Fish have 25% chance to drop <img src="assets/roe.png" align="absmiddle"> Roe.<br>
+<img src="assets/mass.png" align="absmiddle"> Mass Fish have 25% chance to drop <img src="assets/roe.png" align="absmiddle"> Roe (Aberrations with the Mass Essence cannot drop Roe).<br>
 <img src="assets/felicity.png" align="absmiddle"> Felicity Fish have double the chance to drop generic chopping loot (10% chance for the content of the first pool and a 4% chance for a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key).<br>
 <img src="assets/stamina.png" align="absmiddle"> Stamina Fish have a 50% chance to drop Bone Meal.<br>
 <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique Fish have a 50% chance to drop an Abnormal Ink Sac.
@@ -160,7 +160,7 @@ Wispy Cod are the aberration form of Cod. They can be chopped for
 <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
 Raw Aberrated Fish, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
 
-Cod and Wispy Cod were present in the datapack since Version 1.0 - "Dredge the Depths", but were fully integrated in Version 1.2 - "Dredge Deeper"
+Cod and Wispy Cod were present in Version 1.0 - "Dredge the Depths", but weren't fully integrated until Version 1.2 - "Dredge Deeper"
 
 *****
 
