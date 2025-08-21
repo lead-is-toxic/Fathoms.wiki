@@ -5,6 +5,9 @@ Images of texture have been made by upscaling the texture to be 32x32 pixels for
 Fathoms contains a collection of fish that can be caught in different conditions, and have different properties.<br>
 Most fish species have an **Aberration**, a distorted variation that is generally rarer than the ordinary fish, and that have particular properties.<br>
 
+<details>
+<summary>Technical Information</summary>
+
 When loot is caught via fishing, Fathoms first defines the type of loot, that can be either ordinary fish, Aberration, junk, or treasure.<br>
 To define what loot is caught, Fathoms uses Weight, the more Weight an entry has, the more chance it has to be selected if its conditions to be available are fullfilled.<br>
 To define what loot is caught, Fathoms uses Quality, that is affected by [Luck](https://minecraft.wiki/w/Luck).
@@ -20,21 +23,23 @@ These values can be affected by Baits.
 When an ordinary fish is selected, the caught fish depends on the conditions to catch the fish, like the biomes that the fish is in, and on it's specific Weight and Quality property.<br>
 Aberrations do not use Weight, and so when an Aberration is selected, all of the Aberrations of which the conditions to be available are fullfilled generally have the same chance to be caught.
 
-<details>
-<summary>Treasure Fishing Loot</summary>
+</details><br>
 
-Without specific conditions, in all biomes:
+<details>
+<summary>Treasure Loot</summary>
+
+All biomes:
 - <img src="assets/nautilus_shell.png" align="absmiddle"> Nautilus Shell, with 12 Weight.
 - <img src="assets/name_tag.png" align="absmiddle"> Name Tag, with 6 Weight.
 - <img src="assets/enchanted_book.png" align="absmiddle"> Enchanted Book enchanted with a level from 10 to 20 with the enchantments that generated loot can commonly have, with 2 Weight.
 
-In the biomes Deep Frozen Ocean, Deep Cold Ocean, Deep Ocean, Deep Lukewarm Ocean, Frozen Ocean, Ocean, Cold Ocean, Lukewarm Ocean, and Warm Ocean:
+Deep Frozen Ocean, Deep Cold Ocean, Deep Ocean, Deep Lukewarm Ocean, Frozen Ocean, Ocean, Cold Ocean, Lukewarm Ocean, and Warm Ocean:
 - <img src="assets/message_in_a_bottle.png" align="absmiddle"> Message in a Bottle of Ocean, with 7 Weight.
 
-In the biome Rocky Waters:
+Rocky Waters:
 - <img src="assets/message_in_a_bottle.png" align="absmiddle"> Message in a Bottle of Rocky Waters, with 7 Weight.
 
-In the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky Waters:
+Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky Waters:
 - <img src="assets/conch_shell.png" align="absmiddle"> Love Conch Shell, with 2 Weight.
 - <img src="assets/conch_shell.png" align="absmiddle"> Predict Conch Shell, with 2 Weight.  
 - <img src="assets/conch_shell.png" align="absmiddle"> Return Conch Shell, with 2 Weight.
@@ -45,20 +50,20 @@ In the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Beach, and Rocky 
 </details><br>
 
 <details>
-<summary>Junk Fishing Loot</summary>
+<summary>Junk Loot</summary>
 
-Without specific conditions, in all biomes:
+All biomes:
 - <img src="assets/leather.png" align="absmiddle"> Leather, with 3 Weight.
 - <img src="assets/bone.png" align="absmiddle"> Bone, with 2 Weight.
 - <img src="assets/string.png" align="absmiddle"> String, with 3 Weight.
 - <img src="assets/ink_sac.png" align="absmiddle"> Ink Sac, with 2 Weight.
 - <img src="assets/rotten_flesh.png" align="absmiddle"> Rotten Flesh, with 2 Weight.
 
-In the biomes Swamp and Mangrove Swamp:
+Swamp and Mangrove Swamp:
 
 - <img src="assets/lily_pad.png" align="absmiddle"> Lily Pad, with 3 Weight.
 
-In the biomes Jungle, Sparse Jungle, and Bamboo Jungle:
+Jungle, Sparse Jungle, and Bamboo Jungle:
 
 - <img src="assets/bamboo.png" align="absmiddle"> Bamboo, with 2 Weight.
 
@@ -66,6 +71,7 @@ In the biomes Jungle, Sparse Jungle, and Bamboo Jungle:
 
 
 ***
+### Family & Essence
 
 Fish can have a **Family**, that is either <img src="assets/solstice.png" align="absmiddle"> Solstice or <img src="assets/eclipse.png" align="absmiddle"> Eclipse. All fish that have a Family have a counterpart species that is catchable in the same conditions and has the counterpart Family.
 
@@ -78,8 +84,6 @@ The Family of fish that is catchable is determined by the moon phase.
 | <img src="assets/first_quarter.png" align="absmiddle"> First Quarter | <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter |
 | <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent | <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous |
 
-***
-
 Fish can have an **Essence**. There are currently 6 different Essences:
 - <img src="assets/felicity.png" align="absmiddle"> Felicity, which is associated with good luck
 - <img src="assets/mass.png" align="absmiddle"> Mass, which is associated with largeness and high nutritional value
@@ -91,34 +95,41 @@ There are two unused Essences:
 - <img src="assets/vibrance.png" align="absmiddle"> Vibrance, which is associated with colorfulness
 - <img src="assets/abyssal.png" align="absmiddle"> Abyssal, which is associated with extreme and unlikely locations
 
-Essences have uses to perform [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals), and can affect the drops of chopping fish.
+Essences are used when performing [Rituals](https://github.com/leadasintheelement/Fathoms/wiki/Rituals) and can affect loot from chopping fish, detailed below.
+
+***
+### Chopping
+
+All fish can be chopped by being placed on a <img src="assets/mangrove_chopping_block.png" align="absmiddle"> Chopping Block and then being cut with a Sword, Axe, or Ornate Cleaver. This creates loot that varies based on random chance and the properties of the fish being chopped. Each fish also drops an amount of experience, usually tied to the fish's rarity.<br>
+
+<details>
+<summary>Generic Chopping Loot</summary>
+All fish share a chopping loot pool that contains items with a small chance of dropping.
+
+There is a 5% chance for any of the following to drop:
+- 1 to 3 <img src="assets/iron_nugget.png" align="absmiddle"> Iron Nuggets
+- 1 to 3 <img src="assets/gold_nugget.png" align="absmiddle"> Gold Nuggets
+- 1 <img src="assets/emerald.png" align="absmiddle"> Emerald
+- 1 <img src="assets/prismarine_crystals.png" align="absmiddle"> Prismarine Crystals
+- 1 <img src="assets/diamond.png" align="absmiddle"> Diamond
+
+There is an additional 2% chance for each fish to drop a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
+</details><br>
+
+<img src="assets/mass.png" align="absmiddle"> Mass Fish have 25% chance to drop <img src="assets/roe.png" align="absmiddle"> Roe.<br>
+<img src="assets/felicity.png" align="absmiddle"> Felicity Fish have double the chance to drop generic chopping loot (10% chance for the content of the first pool and a 4% chance for a <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key).<br>
+<img src="assets/stamina.png" align="absmiddle"> Stamina Fish have a 50% chance to drop Bone Meal.<br>
+<img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique Fish have a 50% chance to drop an Abnormal Ink Sac.
 
 ***
 
-Most fish can be chopped by being placed on a <img src="assets/mangrove_chopping_block.png" align="absmiddle"> Chopping Block and cut using a Sword or an Axe, this drops loot.<br>
-Some mechanics, like Ornate Cleavers and the ritual Charm of Butchery, can modify the drops of chopping fish, the drops mentionned in this page are the base drops of chopping.
+### Other
 
-<details>
-<summary>There is Generic Chopping Loot that all fish drop when chopped</summary>
-The generic chop loot have 5% chance to drop:
+All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">Chum, tame Cats, and can be cooked and eaten.
 
-- 1 to 3 <img src="assets/iron_nugget.png" align="absmiddle"> Iron Nuggets, with 50 Weight.
-- 1 to 3 <img src="assets/gold_nugget.png" align="absmiddle"> Gold Nuggets, with 50 Weight.
-- 1 <img src="assets/emerald.png" align="absmiddle"> Emerald, with 50 Weight.
-- 1 <img src="assets/prismarine_crystals.png" align="absmiddle"> Prismarine Cristals, with 50 Weight.
-- 1 <img src="assets/diamond.png" align="absmiddle"> Diamond, with 2 Weight.
+***
 
-The generic chop loot separately have 2% chance to drop 1 <img src="assets/sunken_key.png" align="absmiddle"> Sunken Key.
-</details><br>
-
-Fish with the <img src="assets/mass.png" align="absmiddle"> Mass essence have 25% chance to drop 1 <img src="assets/roe.png" align="absmiddle"> Roe.<br>
-Fish with the <img src="assets/felicity.png" align="absmiddle"> Felicity essence have double the chance to drop generic chopping loot (10% chance for the content of the first pool and a 4% chance for <img src="assets/sunken_key.png" align="absmiddle"> Sunken Keys).<br>
-Fish with the <img src="assets/stamina.png" align="absmiddle"> Stamina essence have a 50% chance to drop Bone Meal.<br>
-Fish with the <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle"> Mystique essence have a 50% chance to drop an Abnormal Ink Sac.
-
-**********
-
-<span style="font-size:25">List of Fish:</span>
+### Fish List
 
 ### Cod <img src="https://github.com/user-attachments/assets/5cc298a9-e9c4-4620-bee0-3c19c74b2616" align="absmiddle"> <img src="https://github.com/user-attachments/assets/20e860e8-13f1-4c45-9245-a3cbdae69e3c" align="absmiddle">
 
@@ -145,9 +156,11 @@ Cod are a global fish with the <img src="assets/mass.png" align="absmiddle">Mass
 
 #### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Wispy Cod <img src="https://github.com/user-attachments/assets/53201790-4567-4c82-82a1-2604fc6c1fd0" align="absmiddle"> <img src="https://github.com/user-attachments/assets/02563713-4edc-4325-92cf-fd9f8d051f98" align="absmiddle">
 
-Wispy Cod are the aberration form of Cod with an <span style="color: #FFFF55;">Uncommon</span> rarity. Wispy Cod can be chopped for 
+Wispy Cod are the aberration form of Cod. They can be chopped for 
 <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
 Raw Aberrated Fish, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+
+Cod and Wispy Cod were present in the datapack since Version 1.0 - "Dredge the Depths", but were fully integrated in Version 1.2 - "Dredge Deeper"
 
 *****
 
@@ -168,10 +181,6 @@ Salmon are catchable in the following biomes:
 - Mangrove Swamp
 
 </details><br>
-
-Salmon have no essences and are non-choppable.
-
-Salmon can be used to craft <img src="assets/chum.png" align="absmiddle"> Chum.
 
 #### <img src="assets/aberration.png" align="absmiddle"> Torn Salmon <img src="assets/torn_salmon_texture.png" align="absmiddle">
 The Torn Salmon is the Aberration of the Salmon, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
