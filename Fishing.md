@@ -125,7 +125,7 @@ There is an additional 2% chance for each fish to drop a <img src="assets/sunken
 
 ### Other
 
-All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish can be used to craft <img src="assets/chum.png" align="absmiddle">[Chum](https://github.com/leadasintheelement/Fathoms/wiki/Bait#chum-), tame Cats, and can be cooked and eaten.
+All fish, including <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish and <img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">Aberrated Raw Fish, can be used to craft <img src="assets/chum.png" align="absmiddle">[Chum](https://github.com/leadasintheelement/Fathoms/wiki/Bait#chum-), tame Cats, and can be cooked and eaten.
 
 ***
 
@@ -192,31 +192,51 @@ Salmon and Torn Salmon were present in Version 1.0 - "Dredge the Depths", but we
 
 *****
 
-### Tropical Fish <img src="assets/tropical_fish_texture.png" align="absmiddle">
-The Tropical Fish is a global [vanilla](https://minecraft.wiki/w/Tropical_Fish_(item)) fish.
+### Clownfish <img src="https://github.com/user-attachments/assets/b915cf23-39fd-4774-a84f-3e19edf01e66" align="absmiddle"> <img src="https://github.com/user-attachments/assets/4e687609-0e9f-4d5f-9c39-ed6ae0664e4d" align="absmiddle">
 
-Tropical Fish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, Warm Ocean, Mangrove Swamp, and Lush Caves. Tropical Fish have a Weight of 2.
+Clownfish are a global fish with the <img src="https://github.com/user-attachments/assets/6869879e-0648-486a-8fe0-035e2aff295b" align="absmiddle">Mystique essence. They can be chopped for <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish, Abnormal Ink Sacs, and generic chopping loot.
 
-#### <img src="assets/aberration.png" align="absmiddle"> Jesterfish <img src="assets/jesterfish_texture.png" align="absmiddle">
-The Jesterfish is the Aberration of the Tropical Fish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
+<details>
+<summary>Catchable Biomes</summary>
 
-Jesterfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+- Lukewarm Ocean
+- Deep Lukewarm Ocean
+- Warm Ocean
+- Mangrove Swamp
+- Lush Caves
 
-Jesterfish can be used to brew potions and have the same effect as Fermented Spider Eyes.
+</details><br>
+
+#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Jesterfish <img src="https://github.com/user-attachments/assets/c17b6fc5-ed67-41b7-9008-09c9c9b1e540" align="absmiddle"> <img src="https://github.com/user-attachments/assets/d9e7d0b1-97ff-492e-9052-2456c959ccff" align="absmiddle">
+
+Jesterfish are the aberration form of Clownfish. They can be chopped for 
+<img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
+Raw Aberrated Fish, Abnormal Ink Sacs, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+
+Clownfish and Jesterfish were present in Version 1.0 - "Dredge the Depths", but weren't fully integrated until Version 1.2 - "Dredge Deeper"
 
 *****
 
-### Pufferfish <img src="assets/pufferfish_texture.png" align="absmiddle">
-The Pufferfish is a global [vanilla](https://minecraft.wiki/w/Pufferfish_(item)) fish.
+### Pufferfish <img src="https://github.com/user-attachments/assets/3184a849-8f57-4a42-b40a-f7a9fc7282a5" align="absmiddle"> <img src="https://github.com/user-attachments/assets/664f0c28-1682-4c7f-9197-65edb1e9bc82" align="absmiddle">
 
-Pufferfish are catchable in the biomes Lukewarm Ocean, Deep Lukewarm Ocean, and Warm Ocean. Tropical Fish have a Weight of 10.
+Pufferfish are a global fish with the <img src="assets/cunning.png" align="absmiddle">Cunning essence. They can be chopped for <img src="assets/fish_fillet.png" align="absmiddle">Raw Fish, and generic chopping loot.
 
-Pufferfish have no essences and are non choppable.
+<details>
+<summary>Catchable Biomes</summary>
 
-#### <img src="assets/aberration.png" align="absmiddle"> Shimmerspine Pufferfish <img src="assets/shimmerspine_pufferfish_texture.png" align="absmiddle">
-The Shimmerspine Pufferfish is the Aberration of the Pufferfish, its rarity is <span style="color: #FFFF55;">Uncommon</span>.
+- Lukewarm Ocean
+- Deep Lukewarm Ocean
+- Warm Ocean
 
-Shimmerspine Pufferfish have no essences and are non choppable, they can be eaten to generate a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart, and give the effect Wither II for 30 seconds, Blindness for 30 seconds, and Bad Luck II for 60 seconds.
+</details><br>
+
+#### <img src="https://github.com/user-attachments/assets/95f268f1-ff20-4fe0-923b-22a4af02fea3" align="absmiddle"> Shimmerspine Pufferfish <img src="https://github.com/user-attachments/assets/9a817d86-12de-4b1a-8542-45ba20ecb271" align="absmiddle"> <img src="https://github.com/user-attachments/assets/1809e712-feb6-4f4b-a844-1cc8f37efd3e" align="absmiddle">
+
+Shimmerspine Pufferfish are the aberration form of Pufferfish. They can be chopped for 
+<img src="https://github.com/user-attachments/assets/b6616215-8500-498e-bb91-ed3b83477815" align="absmiddle">
+Raw Aberrated Fish, generic chopping loot, and a <img src="assets/tell_tale_heart.png" align="absmiddle"> Tell-Tale Heart.
+
+Pufferfish and Shimmerspine Pufferfish were present in Version 1.0 - "Dredge the Depths", but weren't fully integrated until Version 1.2 - "Dredge Deeper"
 
 *****
 
