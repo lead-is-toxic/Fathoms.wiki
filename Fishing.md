@@ -84,7 +84,7 @@ The Family of fish that is catchable is determined by the moon phase.
 | <img src="assets/first_quarter.png" align="absmiddle"> First Quarter | <img src="assets/third_quarter.png" align="absmiddle"> Third Quarter |
 | <img src="assets/waxing_crescent.png" align="absmiddle"> Waxing Crescent | <img src="assets/waning_gibbous.png" align="absmiddle"> Waning Gibbous |
 
-Fish can have an **Essence**. There are currently 6 different Essences:
+Fish can have an **Essence**. There are currently five essences:
 - <img src="assets/felicity.png" align="absmiddle"> Felicity, which is associated with good luck
 - <img src="assets/mass.png" align="absmiddle"> Mass, which is associated with largeness and high nutritional value
 - <img src="assets/cunning.png" align="absmiddle"> Cunning, which is associated with irregular survival tactics
