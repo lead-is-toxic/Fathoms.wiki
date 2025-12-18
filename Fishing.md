@@ -988,7 +988,6 @@ Bronzejaw Swordfish items are resistant to damages of fire, explosion, lightning
 *******
 
 ## Fish Guide
-Prepared by Lordphiphi
 
 <img src="https://github.com/user-attachments/assets/a7253aa3-5819-47b6-a0ed-c7e9b76f2a36" align="absmiddle">
 
