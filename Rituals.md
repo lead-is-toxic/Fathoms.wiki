@@ -135,7 +135,7 @@ This ritual is associated with the <img src="https://github.com/user-attachments
 
 Conjure Beasts **summons monsters** in a square area of 64×64 blocks centered on the Aberration Idol of the ritual. The idol will periodically select random positions and summon groups of 1 to 3 monsters at those points.
 
-Each spawned mos has a 30% chance to be a **Zombie**, 25% chance to be a **Creeper**, 20% chance to be a **Skeleton**, 20% chance to be a **Spider**, and a 5% chance to be an **Enderman**. If the selected position is in water, a Drowned will be spawned instead of any other monster. If there is rain when the mobs spawn, Endermen will not spawn and no other monster will spawn to replace them. Zombies, Skeletons, and Drowned will wear trimmed **Turtle Shells** that cannot drop.
+Each spawned mob has a 30% chance to be a **Zombie**, 25% chance to be a **Creeper**, 20% chance to be a **Skeleton**, 20% chance to be a **Spider**, and a 5% chance to be an **Enderman**. If the selected position is in water, a Drowned will be spawned instead of any other monster. If there is rain when the mobs spawn, Endermen will not spawn and no other monster will spawn to replace them. Zombies, Skeletons, and Drowned will wear trimmed **Turtle Shells** that cannot drop.
 
 The level of Conjure Beasts will determine the amount of mobs that are spawned; the higher the level, the greater the number of mobs.
 
